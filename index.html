@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Glass House Estate · Luxury Mountain Villa in Karjat</title>
+    <meta name="description" content="Discover The Glass House Estate: a private 12-acre boutique mountain villa in Karjat, Maharashtra. 4 master suites, 40-ft private infinity pool, dedicated resident chef, and uninterrupted Sahyadri mountain views. 2.5 hours from Mumbai.">
+    <meta property="og:title" content="The Glass House Estate · Luxury Mountain Villa Karjat">
+    <meta property="og:description" content="Private luxury mountain retreat in the Western Ghats. 4 master bedrooms, private pool, resident chef, and unhurried nature.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/pool_mountain_view.jpg">
+
+    <!-- Modern Nature Luxury Typography: Plus Jakarta Sans + Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,15 85,45 85,85 15,85 15,45' fill='none' stroke='%23163B26' stroke-width='6'/%3E%3C/svg%3E">
+</head>
+<body>
+
+    <!-- 01 · TOP NAVIGATION (Forest Green Header Matching Reference) -->
+    <header class="villa-navbar" id="villaNavbar" aria-label="Main Navigation">
+        <div class="villa-container nav-inner-container">
+            <a href="index.html" class="nav-brand-group" aria-label="The Glass House Estate Home">
+                <div class="nav-brand-logo-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="12 2 22 8.5 22 20 2 20 2 8.5 12 2" stroke-width="1.8"/><line x1="12" y1="20" x2="12" y2="10" stroke-width="1.8"/></svg>
+                </div>
+                <div class="nav-brand-text">
+                    <span class="nav-brand-title">THE GLASS HOUSE</span>
+                    <span class="nav-brand-sub">MOUNTAIN ESTATE · KARJAT</span>
+                </div>
+            </a>
+
+            <ul class="nav-inline-links">
+                <li><a href="about.html" class="nav-link active">The Villa</a></li>
+                <li><a href="accommodation.html" class="nav-link">Accommodation</a></li>
+                <li><a href="experiences.html" class="nav-link">Experiences</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="location.html" class="nav-link">Location</a></li>
+            </ul>
+
+            <div class="nav-right-actions">
+                <a href="#booking" class="nav-book-pill">
+                    <span>BOOK YOUR STAY</span>
+                </a>
+                <button type="button" class="nav-menu-btn" id="openMenuBtn" aria-label="Open mobile navigation menu">
+                    <div class="burger-bars" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>MENU</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 02 · HERO BANNER (Clean, High-Impact Editorial Composition) -->
+    <section class="hero-nature-banner" id="hero" aria-label="The Glass House Estate">
+        <div class="hero-bg-container">
+            <img src="assets/images/pool_mountain_view.jpg" alt="Infinity pool overlooking the Sahyadri mountains at The Glass House Estate, Karjat" class="hero-bg-img" id="heroParallaxImg" fetchpriority="high">
+            <div class="hero-bg-overlay"></div>
+        </div>
+
+        <div class="villa-container" style="position: relative; z-index: 10;">
+            <div class="hero-nature-center" data-aos="fade-up" data-aos-duration="900">
+                <span class="hero-tag-breadcrumb">Karjat, Maharashtra · 2.5 hrs from Mumbai</span>
+                <h1 class="hero-nature-title">The Glass House</h1>
+                <p class="hero-nature-subtitle">A private 4-bedroom mountain estate set on 12 secluded acres in the Sahyadri foothills.</p>
+                <div class="hero-cta-row">
+                    <a href="#booking" class="btn-hero-pill">
+                        <span>Reserve Your Stay</span>
+                    </a>
+                    <a href="#about" class="link-editorial on-dark">
+                        <span>Explore the Villa →</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 03 · QUIET ARCHITECTURAL FACT STRIP -->
+    <section class="estate-fact-strip" aria-label="Estate Highlights">
+        <div class="villa-container">
+            <div class="estate-fact-grid">
+                <div class="estate-fact-item">
+                    <span class="estate-fact-value">4 Master Suites</span>
+                    <span class="estate-fact-label">Sleeps up to 12 guests</span>
+                </div>
+                <div class="estate-fact-item">
+                    <span class="estate-fact-value">12 Private Acres</span>
+                    <span class="estate-fact-label">Single-party exclusive hire</span>
+                </div>
+                <div class="estate-fact-item">
+                    <span class="estate-fact-value">40-ft Infinity Pool</span>
+                    <span class="estate-fact-label">Overlooking the valley</span>
+                </div>
+                <div class="estate-fact-item">
+                    <span class="estate-fact-value">Resident Chef</span>
+                    <span class="estate-fact-label">Fresh home-style dining</span>
+                </div>
+                <div class="estate-fact-item">
+                    <span class="estate-fact-value">2.5 Hours</span>
+                    <span class="estate-fact-label">Drive from Mumbai &amp; Pune</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 04 · SECTION: THE VILLA (Two-Column Editorial Introduction) -->
+    <section class="section-introduction" id="about" aria-label="About The Glass House">
+        <div class="villa-container">
+            <div class="intro-two-col">
+                <div class="intro-text-col" data-aos="fade-right">
+                    <span class="section-eyebrow">The Estate</span>
+                    <h2 class="section-heading-serif">A private glass-and-stone retreat in the Sahyadri foothills.</h2>
+                    <p class="intro-lead-text">
+                        Set on 12 quiet acres at the base of the Sahyadri cliffs, The Glass House is designed for families and close groups looking for genuine privacy away from crowded resorts.
+                    </p>
+                    <p class="intro-body-text">
+                        Floor-to-ceiling glass pavilions open directly onto the valley, while our resident chef and on-site team take care of every meal and detail around your schedule.
+                    </p>
+                    <div class="intro-actions">
+                        <a href="about.html" class="btn-pill-primary">
+                            <span>Discover the Estate</span>
+                        </a>
+                        <a href="location.html" class="link-editorial">
+                            <span>Explore Location →</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="intro-visual-col" data-aos="fade-left">
+                    <img src="assets/images/villa_living_room.jpg" alt="Double-height living lounge with floor-to-ceiling glass overlooking mountains" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 05 · SECTION: THE ARCHITECTURE (Asymmetric 12-Column Grid) -->
+    <section class="section-explore-villa" id="explore" aria-label="Architectural Highlights">
+        <div class="villa-container">
+            <div class="section-header-center" data-aos="fade-up">
+                <span class="section-eyebrow">THE ARCHITECTURE</span>
+                <h2 class="section-heading-serif">Designed in Harmony with the Landscape</h2>
+                <p class="section-paragraph-lead">
+                    Natural basalt stone, reclaimed teakwood beams, double-height glass walls, and wide open-air decks that dissolve the boundary between indoor luxury and wild mountain beauty.
+                </p>
+            </div>
+
+            <div class="explore-layout">
+                <!-- Tile 1: Infinity Pool (Span 8) -->
+                <div class="explore-tile tile-span-8" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/images/pool_mountain_view.jpg" alt="40-ft private infinity pool and sundeck overlooking Sahyadris" loading="lazy">
+                    <div class="tile-caption-overlay">
+                        <h4>Private Infinity Swimming Pool</h4>
+                        <span>40-Ft Clean Mountain Water Pool with Sun Loungers</span>
+                    </div>
+                </div>
+
+                <!-- Tile 2: Master Bedroom (Span 4) -->
+                <div class="explore-tile tile-span-4" data-aos="fade-up" data-aos-delay="150">
+                    <img src="assets/images/cottage_bedroom.jpg" alt="Master suite with panoramic view" loading="lazy">
+                    <div class="tile-caption-overlay">
+                        <h4>Master Panorama Suite</h4>
+                        <span>Teak Beams &amp; Valley View</span>
+                    </div>
+                </div>
+
+                <!-- Tile 3: Glass Living Lounge (Span 6) -->
+                <div class="explore-tile tile-span-6" data-aos="fade-up" data-aos-delay="200">
+                    <img src="assets/images/villa_living_room.jpg" alt="Double-height living pavilion" loading="lazy">
+                    <div class="tile-caption-overlay">
+                        <h4>Double-Height Living Pavilion</h4>
+                        <span>Floor-to-Ceiling Glass &amp; Mountain Vistas</span>
+                    </div>
+                </div>
+
+                <!-- Tile 4: Dining Verandah (Span 6) -->
+                <div class="explore-tile tile-span-6" data-aos="fade-up" data-aos-delay="250">
+                    <img src="assets/images/home_cooked_meal.jpg" alt="Verandah dining experience" loading="lazy">
+                    <div class="tile-caption-overlay">
+                        <h4>Outdoor Dining Deck</h4>
+                        <span>Fresh Farm-to-Table Meals by Resident Chef</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 06 · SECTION: ACCOMMODATION (Residences) -->
+    <section class="section-accommodation" id="accommodation" aria-label="Suites and Bedrooms">
+        <div class="villa-container">
+            <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 56px; flex-wrap: wrap; gap: 20px;">
+                <div>
+                    <span class="section-eyebrow">THE RESIDENCES</span>
+                    <h2 class="section-heading-serif" style="margin-bottom: 0;">Sleeping Arrangements</h2>
+                </div>
+                <a href="accommodation.html" class="btn-pill-outline">
+                    <span>VIEW ALL SPECIFICATIONS</span>
+                </a>
+            </div>
+
+            <!-- Bedroom 1 -->
+            <article class="accommodation-card" data-aos="fade-up">
+                <div class="accommodation-visual">
+                    <img src="assets/images/cottage_bedroom.jpg" alt="The Sahyadri Panorama Master Suite" loading="lazy">
+                    <span class="accommodation-badge">Suite 01 · Upper Eastern Wing</span>
+                </div>
+                <div class="accommodation-content">
+                    <div>
+                        <span class="section-eyebrow">Master Residence</span>
+                        <h3 class="suite-title">The Sahyadri Panorama Master Suite</h3>
+                        <p style="font-size: 0.95rem; color: var(--text-muted); line-height: 1.75;">
+                            Perched on the upper eastern wing framing sunrise over the Sahyadri peaks. Features a king teakwood bed with Egyptian cotton linen, private 200 sq.ft. timber viewing deck, and an attached open-sky bathroom with a volcanic stone soaking tub.
+                        </p>
+                        <div class="suite-specs-grid">
+                            <div class="spec-item"><span class="bullet">■</span> King Teakwood Bed</div>
+                            <div class="spec-item"><span class="bullet">■</span> 2 Adults + 1 Child</div>
+                            <div class="spec-item"><span class="bullet">■</span> Open-Sky Stone Bath</div>
+                            <div class="spec-item"><span class="bullet">■</span> Private Viewing Deck</div>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 16px; margin-top: 16px; flex-wrap: wrap;">
+                        <a href="accommodation.html#suite-1" class="btn-pill-primary" style="padding: 12px 26px;">VIEW SUITE DETAILS</a>
+                        <a href="#booking" class="btn-pill-outline" style="padding: 12px 26px;">CHECK DATES</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Bedroom 2 -->
+            <article class="accommodation-card" data-aos="fade-up">
+                <div class="accommodation-visual">
+                    <img src="assets/images/pool_deck_sunset.jpg" alt="The Garden Poolside Suite" loading="lazy">
+                    <span class="accommodation-badge">Suite 02 · Ground Level Pool Deck</span>
+                </div>
+                <div class="accommodation-content">
+                    <div>
+                        <span class="section-eyebrow">Poolside Living</span>
+                        <h3 class="suite-title">The Garden Poolside Suite</h3>
+                        <p style="font-size: 0.95rem; color: var(--text-muted); line-height: 1.75;">
+                            Seamless indoor-outdoor living with direct sliding glass doors opening onto the infinity pool deck and lush lawn gardens. Finished with handcrafted cane writing desks and an ensuite volcanic basalt bathroom with monsoon rain shower.
+                        </p>
+                        <div class="suite-specs-grid">
+                            <div class="spec-item"><span class="bullet">■</span> King Canopy Bed</div>
+                            <div class="spec-item"><span class="bullet">■</span> 2 Guests</div>
+                            <div class="spec-item"><span class="bullet">■</span> Direct Pool Deck Access</div>
+                            <div class="spec-item"><span class="bullet">■</span> Ensuite Basalt Bath</div>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 16px; margin-top: 16px; flex-wrap: wrap;">
+                        <a href="accommodation.html#suite-2" class="btn-pill-primary" style="padding: 12px 26px;">VIEW SUITE DETAILS</a>
+                        <a href="#booking" class="btn-pill-outline" style="padding: 12px 26px;">CHECK DATES</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 07 · SECTION: EXPERIENCES (Curated Mountain Rituals) -->
+    <section class="section-experiences" id="experiences" aria-label="Curated Experiences">
+        <div class="villa-container">
+            <div class="section-header-center" data-aos="fade-up">
+                <span class="section-eyebrow">FIELD DISPATCHES</span>
+                <h2 class="section-heading-serif">Unhurried Mountain Rituals</h2>
+                <p class="section-paragraph-lead">
+                    Time in the foothills flows by sunrise mist, cold freshwater cascades, open-air feasts, and star-filled night skies.
+                </p>
+            </div>
+
+            <div class="experiences-grid">
+                <!-- Exp 1 -->
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="experience-img-wrap">
+                        <img src="assets/images/pool_mountain_view.jpg" alt="Poolside serenity overlooking mountains" loading="lazy">
+                    </div>
+                    <div class="experience-info">
+                        <div>
+                            <span class="experience-category">Water Sanctuary</span>
+                            <h3 class="experience-title">Infinity Pool &amp; Mountain Sundowners</h3>
+                            <p class="experience-desc">Float along the basalt coping as twilight washes the Karjat ridges in deep amber and purple hues.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exp 2 -->
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="experience-img-wrap">
+                        <img src="assets/images/home_cooked_meal.jpg" alt="Home-cooked farm dining" loading="lazy">
+                    </div>
+                    <div class="experience-info">
+                        <div>
+                            <span class="experience-category">Culinary Craft</span>
+                            <h3 class="experience-title">Farm-to-Table Private Dining</h3>
+                            <p class="experience-desc">Freshly baked bhakris, organic village vegetables, and multi-course meals prepared by your resident chef.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exp 3 -->
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="experience-img-wrap">
+                        <img src="assets/images/slow_campfire.jpg" alt="Evening stone bonfire under stars" loading="lazy">
+                    </div>
+                    <div class="experience-info">
+                        <div>
+                            <span class="experience-category">Night Assembly</span>
+                            <h3 class="experience-title">Bonfire &amp; Sahyadri Stargazing</h3>
+                            <p class="experience-desc">A stone campfire circle with zero urban light pollution, offering breathtaking views of the Milky Way.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 56px;">
+                <a href="experiences.html" class="btn-pill-primary">
+                    <span>EXPLORE ALL EXPERIENCES</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 08 · SECTION: AMENITIES (Forest Dark Grid) -->
+    <section class="section-amenities" id="amenities" aria-label="Villa Amenities">
+        <div class="villa-container">
+            <div class="section-header-center" data-aos="fade-up">
+                <span class="section-eyebrow on-dark">ESTATE COMFORTS</span>
+                <h2 class="section-heading-serif on-dark">Refined Hospitality &amp; Amenities</h2>
+                <p class="section-paragraph-lead on-dark">
+                    Every detail curated for effortless comfort, privacy, and uninterrupted peace.
+                </p>
+            </div>
+
+            <div class="amenities-grid">
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="50">
+                    <svg class="amenity-icon-svg" viewBox="0 0 24 24"><path d="M2 12c2.5-3 5.5-3 8 0s5.5 3 8 0M2 17c2.5-3 5.5-3 8 0s5.5 3 8 0M2 7c2.5-3 5.5-3 8 0s5.5 3 8 0"/></svg>
+                    <h3 class="amenity-title">Private Infinity Pool</h3>
+                    <p class="amenity-desc">40-ft clean mountain pool exclusively reserved for your party with sundeck and loungers.</p>
+                </div>
+
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="100">
+                    <svg class="amenity-icon-svg" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+                    <h3 class="amenity-title">Dedicated Resident Chef</h3>
+                    <p class="amenity-desc">Home-style Maharashtrian and multi-cuisine meals cooked fresh according to your dietary preferences.</p>
+                </div>
+
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="150">
+                    <svg class="amenity-icon-svg" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>
+                    <h3 class="amenity-title">High-Speed Fibre Wi-Fi</h3>
+                    <p class="amenity-desc">150 Mbps dedicated connection across all bedrooms, decks, and poolside for uninterrupted connectivity.</p>
+                </div>
+
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="200">
+                    <svg class="amenity-icon-svg" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    <h3 class="amenity-title">100% Generator Backup</h3>
+                    <p class="amenity-desc">Automated silent power generation ensuring zero disruptions during monsoons and summer afternoons.</p>
+                </div>
+
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="250">
+                    <svg class="amenity-icon-svg" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="3"/><path d="M12 7v4"/></svg>
+                    <h3 class="amenity-title">Central Air Conditioning</h3>
+                    <p class="amenity-desc">Individual climate control across all 4 suites and the double-height living lounge.</p>
+                </div>
+
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="300">
+                    <svg class="amenity-icon-svg" viewBox="0 0 24 24"><path d="M12 2c-2 4-6 6-6 11a6 6 0 0 0 12 0c0-5-4-7-6-11z"/></svg>
+                    <h3 class="amenity-title">Bonfire &amp; BBQ Lawn</h3>
+                    <p class="amenity-desc">Stone fire pit circle with complimentary firewood, campaign chairs, and barbecue skewers.</p>
+                </div>
+
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="350">
+                    <svg class="amenity-icon-svg" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    <h3 class="amenity-title">Secure Gated Parking</h3>
+                    <p class="amenity-desc">Private enclosed parking accommodating up to 8 vehicles with on-site staff surveillance.</p>
+                </div>
+
+                <div class="amenity-card" data-aos="fade-up" data-aos-delay="400">
+                    <svg class="amenity-icon-svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    <h3 class="amenity-title">Daily Housekeeping</h3>
+                    <p class="amenity-desc">Discreet daily housekeeping, evening turndown service, and fresh organic cotton linens.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 09 · SECTION: GALLERY (Visual Archive & Lightbox) -->
+    <section class="section-gallery" id="gallery" aria-label="Photo Gallery">
+        <div class="villa-container">
+            <div class="section-header-center" data-aos="fade-up">
+                <span class="section-eyebrow">VISUAL ARCHIVE</span>
+                <h2 class="section-heading-serif">Estate Photo Gallery</h2>
+                <p class="section-paragraph-lead">Click on any photograph to view in high-resolution full-screen mode.</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="gallery-filter-tabs">
+                <button type="button" class="filter-tab-btn active" data-filter="all">ALL PHOTOS</button>
+                <button type="button" class="filter-tab-btn" data-filter="Exterior">EXTERIOR</button>
+                <button type="button" class="filter-tab-btn" data-filter="Interiors">INTERIORS</button>
+                <button type="button" class="filter-tab-btn" data-filter="Bedrooms">BEDROOMS</button>
+                <button type="button" class="filter-tab-btn" data-filter="Swimming Pool">SWIMMING POOL</button>
+                <button type="button" class="filter-tab-btn" data-filter="Nature and Views">NATURE &amp; VIEWS</button>
+            </div>
+
+            <!-- Masonry Grid -->
+            <div class="gallery-masonry-grid" id="galleryGrid">
+                <div class="gallery-item span-2-wide" data-category="Swimming Pool" data-title="Infinity Pool Overlooking Sahyadris" data-aos="fade-up">
+                    <img src="assets/images/pool_mountain_view.jpg" alt="Infinity Pool Overlooking Sahyadris" loading="lazy">
+                    <div class="gallery-item-overlay"><span>40-Ft Infinity Pool</span></div>
+                </div>
+                <div class="gallery-item" data-category="Interiors" data-title="Double-Height Glass Living Lounge" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/images/villa_living_room.jpg" alt="Double-Height Glass Living Lounge" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Living Lounge</span></div>
+                </div>
+                <div class="gallery-item" data-category="Exterior" data-title="Villa Architecture &amp; Trellis" data-aos="fade-up" data-aos-delay="150">
+                    <img src="assets/images/villa_dusk_exterior.jpg" alt="Villa Architecture & Trellis" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Estate Architecture</span></div>
+                </div>
+                <div class="gallery-item" data-category="Bedrooms" data-title="Sahyadri Panorama Master Bedroom" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/images/luxury_bedroom_suite.jpg" alt="Sahyadri Panorama Master Bedroom" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Master Bedroom</span></div>
+                </div>
+                <div class="gallery-item span-2-wide" data-category="Swimming Pool" data-title="Sunset Infinity Pool Deck" data-aos="fade-up" data-aos-delay="150">
+                    <img src="assets/images/pool_deck_sunset.jpg" alt="Sunset Infinity Pool Deck" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Golden Hour Pool Deck</span></div>
+                </div>
+                <div class="gallery-item" data-category="Nature and Views" data-title="Volcanic Stone Escarpment" data-aos="fade-up" data-aos-delay="200">
+                    <img src="assets/images/canyon_hero.jpg" alt="Volcanic Stone Escarpment" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Karjat Cliffs</span></div>
+                </div>
+                <div class="gallery-item" data-category="Interiors" data-title="Open-Air River Stone Bath" data-aos="fade-up" data-aos-delay="250">
+                    <img src="assets/images/stone_bath.jpg" alt="Open-Air River Stone Bath" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Stone Bath</span></div>
+                </div>
+                <div class="gallery-item" data-category="Nature and Views" data-title="Freshwater Stream &amp; Banana Grove" data-aos="fade-up" data-aos-delay="300">
+                    <img src="assets/images/banana_circle.jpg" alt="Freshwater Stream & Banana Grove" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Stream Walk</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10 · SECTION: LOCATION (Karjat Foothills & Distance Logistics) -->
+    <section class="section-location" id="location" aria-label="Location Details">
+        <div class="villa-container">
+            <div class="location-layout">
+                <div class="location-card-box" data-aos="fade-right">
+                    <span class="section-eyebrow">THE GEOGRAPHY</span>
+                    <h2 class="section-heading-serif">Two Hours from Mumbai. Worlds Away in Mind.</h2>
+                    <p style="font-size: 0.95rem; line-height: 1.8; color: var(--text-muted);">
+                        Located in the quiet foothills of Karjat, Maharashtra. Protected by towering volcanic basalt cliffs and natural stream waterfalls, offering a seamless weekend escape without tedious long-distance journeys.
+                    </p>
+
+                    <div class="distance-list">
+                        <div class="distance-row">
+                            <span class="distance-city">Mumbai (Bandra / BKC)</span>
+                            <span class="distance-details">78 KM · 2.5 Hours via Shedung Toll</span>
+                        </div>
+                        <div class="distance-row">
+                            <span class="distance-city">Pune (Kothrud / Baner)</span>
+                            <span class="distance-details">102 KM · 3.0 Hours via Bhor Ghat</span>
+                        </div>
+                        <div class="distance-row">
+                            <span class="distance-city">Karjat Junction Railway Station</span>
+                            <span class="distance-details">22 KM · 25 Minutes (Private Pickup)</span>
+                        </div>
+                        <div class="distance-row">
+                            <span class="distance-city">Navi Mumbai International Airport</span>
+                            <span class="distance-details">58 KM · 1.5 Hours</span>
+                        </div>
+                    </div>
+
+                    <a href="location.html" class="btn-pill-primary">
+                        <span>VIEW DRIVING DIRECTIONS</span>
+                    </a>
+                </div>
+
+                <div class="map-embed-wrapper" data-aos="fade-left" style="background: var(--color-surface-light); border: 1px solid var(--border-light); border-radius: var(--radius-card); padding: 36px; display: flex; flex-direction: column; justify-content: space-between; min-height: 400px;">
+                    <div>
+                        <span class="section-eyebrow">ESTATE COORDINATES</span>
+                        <h3 style="font-family: var(--font-serif); font-size: 1.8rem; font-weight: 600; color: var(--color-forest-dark); margin-bottom: 10px;">Karjat Foothills · Sahyadris</h3>
+                        <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.6; max-width: 420px;">
+                            18.9102° N, 73.3283° E · Off Old Mumbai–Pune Highway (NH-48), 15 minutes past Shedung Toll Plaza.
+                        </p>
+                    </div>
+                    <svg viewBox="0 0 420 180" style="width: 100%; height: auto; margin: 24px 0; border-radius: 12px; background: var(--color-white); border: 1px solid var(--border-subtle);" aria-hidden="true">
+                        <path d="M 30 140 Q 120 110 210 95 T 385 45" fill="none" stroke="#D5D0C7" stroke-width="2" stroke-dasharray="5 5"/>
+                        <path d="M 30 140 Q 120 110 210 95" fill="none" stroke="#181817" stroke-width="2.5"/>
+                        <circle cx="30" cy="140" r="5" fill="#7D756E"/>
+                        <text x="30" y="162" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600" fill="#585651">Mumbai (2.5 hrs)</text>
+                        <circle cx="210" cy="95" r="7" fill="#181817"/>
+                        <circle cx="210" cy="95" r="14" fill="none" stroke="#181817" stroke-opacity="0.25" stroke-width="1.5"/>
+                        <text x="165" y="72" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" fill="#181817">The Glass House</text>
+                        <circle cx="385" cy="45" r="5" fill="#7D756E"/>
+                        <text x="320" y="30" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="600" fill="#585651">Pune (2 hrs)</text>
+                    </svg>
+                    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 16px; border-top: 1px solid var(--border-subtle);">
+                        <span style="font-size: 0.78rem; font-weight: 600; color: var(--text-muted); letter-spacing: 0.08em; text-transform: uppercase;">Exact GPS Pin Shared Upon Booking</span>
+                        <a href="https://maps.google.com/?q=18.9102,73.3283" target="_blank" rel="noopener noreferrer" class="link-editorial">OPEN GOOGLE MAPS →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11 · SECTION: DIRECT RESERVATION & CALENDAR -->
+    <section class="section-booking-engine" id="booking" aria-label="Booking Engine">
+        <div class="villa-container">
+            <div class="section-header-center" data-aos="fade-up">
+                <span class="section-eyebrow on-dark">Direct Reservation</span>
+                <h2 class="section-heading-serif on-dark">Plan Your Stay</h2>
+                <p class="section-paragraph-lead on-dark">
+                    Share your preferred dates and party size below. Guaranteed direct reservations with zero intermediary commission.
+                </p>
+            </div>
+
+            <div class="booking-engine-grid">
+                <!-- Section: Booking Enquiry Form -->
+                <div class="enquiry-card" data-aos="fade-up">
+                    <span style="font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-inv-sub); display: block; margin-bottom: 8px;">Guest Details</span>
+                    <h3 class="enquiry-form-title">Reservation Request</h3>
+
+                    <form id="villaBookingForm">
+                        <div class="form-group-luxury">
+                            <label for="guestFullName">Full Name *</label>
+                            <input type="text" id="guestFullName" class="form-input-luxury" placeholder="e.g. Vikramaditya Oberoi" required>
+                        </div>
+
+                        <div class="form-row-two">
+                            <div class="form-group-luxury">
+                                <label for="guestPhone">WhatsApp / Mobile *</label>
+                                <input type="tel" id="guestPhone" class="form-input-luxury" placeholder="+91 98200 00000" required>
+                            </div>
+                            <div class="form-group-luxury">
+                                <label for="guestEmail">Email Address</label>
+                                <input type="email" id="guestEmail" class="form-input-luxury" placeholder="name@domain.com">
+                            </div>
+                        </div>
+
+                        <div class="form-row-two">
+                            <div class="form-group-luxury">
+                                <label for="checkInDate">Check-In Date *</label>
+                                <input type="date" id="checkInDate" class="form-input-luxury" required>
+                            </div>
+                            <div class="form-group-luxury">
+                                <label for="checkOutDate">Check-Out Date *</label>
+                                <input type="date" id="checkOutDate" class="form-input-luxury" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row-two">
+                            <div class="form-group-luxury">
+                                <label for="adultsCount">Adults</label>
+                                <select id="adultsCount" class="form-select-luxury">
+                                    <option value="2">2 Adults</option>
+                                    <option value="4">4 Adults</option>
+                                    <option value="6">6 Adults</option>
+                                    <option value="8" selected>8 Adults (Base)</option>
+                                    <option value="10">10 Adults</option>
+                                    <option value="12">12 Adults (Max)</option>
+                                </select>
+                            </div>
+                            <div class="form-group-luxury">
+                                <label for="childrenCount">Children (Under 12)</label>
+                                <select id="childrenCount" class="form-select-luxury">
+                                    <option value="0" selected>0 Children</option>
+                                    <option value="1">1 Child</option>
+                                    <option value="2">2 Children</option>
+                                    <option value="4">4 Children</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group-luxury">
+                            <label for="specialRequestsText">Special Hosting &amp; Meal Preferences (Optional)</label>
+                            <textarea id="specialRequestsText" rows="2" class="form-textarea-luxury" placeholder="e.g. Jain food, bonfire timing, anniversary arrangement, pet travelling with us..."></textarea>
+                        </div>
+
+                        <!-- Live Pricing Calculation Receipt -->
+                        <div class="booking-summary-receipt" id="bookingReceipt">
+                            <div style="text-align: center; color: var(--text-inv-sub); padding: 12px 0;">
+                                Select your check-in and check-out dates to view an instant price quote.
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-pill-primary on-dark" style="width: 100%; margin-bottom: 12px;">
+                            <span>SUBMIT BOOKING REQUEST</span>
+                        </button>
+
+                        <button type="button" id="btnWhatsAppInquiry" class="btn-pill-outline on-dark" style="width: 100%;">
+                            <span>INQUIRE VIA WHATSAPP</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12 · SECTION: GUEST REFLECTIONS (Testimonials) -->
+    <section class="section-testimonials" aria-label="Guest Testimonials">
+        <div class="villa-container">
+            <div class="section-header-center" data-aos="fade-up">
+                <span class="section-eyebrow">GENUINE WORDS</span>
+                <h2 class="section-heading-serif">Guest Reflections</h2>
+                <p class="section-paragraph-lead">Private memories from families, couples, and small group retreats.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <article class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <p class="testimonial-quote">
+                        "The Glass House is by far the most exquisite private villa in Karjat. The infinity pool looking straight into the misty escarpments, combined with the resident chef's Maharashtrian thali, made our anniversary unforgettable."
+                    </p>
+                    <div class="testimonial-author">
+                        <span class="author-name">Rajiv &amp; Ananya Singhania</span>
+                        <span class="author-city">South Mumbai · Stayed Oct 2026</span>
+                    </div>
+                </article>
+
+                <article class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <p class="testimonial-quote">
+                        "Just a 3-hour smooth drive from Pune. Having the entire 12-acre property to ourselves meant our children could explore the stream freely while we enjoyed morning coffee on the verandah. Truly exceptional privacy."
+                    </p>
+                    <div class="testimonial-author">
+                        <span class="author-name">Dr. Sameer Kulkarni &amp; Family</span>
+                        <span class="author-city">Kothrud, Pune · Stayed Sep 2026</span>
+                    </div>
+                </article>
+
+                <article class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <p class="testimonial-quote">
+                        "The monsoon view from the double-height living room is surreal—clouds literally drift right past the glass doors. The evening campfire with stargazing was the highlight of our weekend getaway."
+                    </p>
+                    <div class="testimonial-author">
+                        <span class="author-name">Pooja Mehta &amp; Friends</span>
+                        <span class="author-city">Bandra, Mumbai · Stayed Aug 2026</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13 · SECTION: FAQ (Accordion Component) -->
+    <section class="section-faq" aria-label="Frequently Asked Questions">
+        <div class="villa-container">
+            <div class="section-header-center" data-aos="fade-up">
+                <span class="section-eyebrow">FREQUENT INQUIRIES</span>
+                <h2 class="section-heading-serif">Everything You Need to Know</h2>
+            </div>
+
+            <div class="faq-accordion-wrap">
+                <div class="faq-card open">
+                    <button type="button" class="faq-question-btn">
+                        <span>What are the check-in and check-out timings?</span>
+                        <span class="faq-icon-cross">+</span>
+                    </button>
+                    <div class="faq-answer-body">
+                        <p>Check-in is from 02:00 PM onwards, and check-out is by 11:00 AM. Early check-in or late check-out is subject to availability and prior confirmation with our estate manager.</p>
+                    </div>
+                </div>
+
+                <div class="faq-card">
+                    <button type="button" class="faq-question-btn">
+                        <span>What is the maximum guest capacity of the villa?</span>
+                        <span class="faq-icon-cross">+</span>
+                    </button>
+                    <div class="faq-answer-body">
+                        <p>The villa has 4 spacious master suites and comfortably accommodates up to 8 adults on existing beds. Extra luxury rollaway mattresses and bedding are available to host up to 12 guests total.</p>
+                    </div>
+                </div>
+
+                <div class="faq-card">
+                    <button type="button" class="faq-question-btn">
+                        <span>Are meals and a resident chef available?</span>
+                        <span class="faq-icon-cross">+</span>
+                    </button>
+                    <div class="faq-answer-body">
+                        <p>Yes. A dedicated resident chef prepares all fresh home-cooked meals according to your dietary preferences (vegetarian, non-vegetarian, Jain, or specific allergies). All-inclusive farm-fresh meal packages are available.</p>
+                    </div>
+                </div>
+
+                <div class="faq-card">
+                    <button type="button" class="faq-question-btn">
+                        <span>Is the villa accessible for corporate offsites or gatherings?</span>
+                        <span class="faq-icon-cross">+</span>
+                    </button>
+                    <div class="faq-answer-body">
+                        <p>Yes. The estate is ideal for executive leadership offsites, creative team retreats, and quiet family celebrations. High-speed 150 Mbps Wi-Fi and 100% generator backup ensure zero disruption.</p>
+                    </div>
+                </div>
+
+                <div class="faq-card">
+                    <button type="button" class="faq-question-btn">
+                        <span>What is the cancellation policy?</span>
+                        <span class="faq-icon-cross">+</span>
+                    </button>
+                    <div class="faq-answer-body">
+                        <p>Cancellations made 14 days or more prior to arrival receive an 80% refund or free date rescheduling. Please review our detailed <a href="cancellation-policy.html" style="text-decoration: underline; color: var(--color-forest-dark);">cancellation policy page</a> for complete terms.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14 · ARCHITECTURAL FOOTER -->
+    <footer class="villa-footer-main" aria-label="Main Footer">
+        <div class="villa-container">
+            <div class="footer-top-grid">
+                <!-- Col 1: Brand Info -->
+                <div class="footer-brand-bio">
+                    <span class="footer-brand-name">THE GLASS HOUSE</span>
+                    <span class="footer-brand-tagline">PRIVATE MOUNTAIN ESTATE · KARJAT</span>
+                    <p>
+                        A 12-acre architectural sanctuary tucked beneath the Sahyadri escarpments. Created for those who cherish restorative nature, complete privacy, and authentic hospitality.
+                    </p>
+                    <div style="font-size: 0.75rem; color: var(--text-inv-sub); letter-spacing: 0.12em;">
+                        <span>18.9102° N, 73.3283° E · ELEVATION 420M</span>
+                    </div>
+                </div>
+
+                <!-- Col 2: Navigation Links -->
+                <div>
+                    <h4 class="footer-col-title">THE ESTATE</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="about.html">About The Villa</a></li>
+                        <li><a href="accommodation.html">Accommodation</a></li>
+                        <li><a href="experiences.html">Curated Experiences</a></li>
+                        <li><a href="gallery.html">Visual Archive</a></li>
+                        <li><a href="location.html">Location &amp; Routes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Guest Information -->
+                <div>
+                    <h4 class="footer-col-title">RESERVATIONS</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#booking">Check Availability</a></li>
+                        <li><a href="terms.html">Estate Terms &amp; Rules</a></li>
+                        <li><a href="cancellation-policy.html">Cancellation Policy</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="admin.html">Estate Portal</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Concierge Contact -->
+                <div>
+                    <h4 class="footer-col-title">CONCIERGE</h4>
+                    <ul class="footer-links-list" style="gap: 16px;">
+                        <li>
+                            <span style="font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-inv-sub); display: block; margin-bottom: 4px;">Direct WhatsApp</span>
+                            <a href="https://wa.me/919820000000" target="_blank" rel="noopener" style="font-size: 1rem; font-weight: 700; color: var(--color-white);">+91 98200 00000</a>
+                        </li>
+                        <li>
+                            <span style="font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-inv-sub); display: block; margin-bottom: 4px;">Email Inquiries</span>
+                            <a href="mailto:stay@theglasshousekarjat.com" style="color: var(--color-white);">stay@theglasshousekarjat.com</a>
+                        </li>
+                        <li style="margin-top: 8px;">
+                            <a href="contact.html" class="link-editorial on-dark">SEND A MESSAGE →</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom-bar">
+                <span>© 2026 The Glass House Estate. All rights reserved. Single party exclusive hire.</span>
+                <span>Karjat Foothills · Western Ghats · Maharashtra, India</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP PILL BUTTON -->
+    <a href="https://wa.me/919820000000?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20booking%20The%20Glass%20House%20Estate." class="floating-whatsapp-trigger" target="_blank" rel="noopener" aria-label="Contact Concierge on WhatsApp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        <span class="label">WHATSAPP CONCIERGE</span>
+    </a>
+
+    <!-- FULLSCREEN NAVIGATION MODAL -->
+    <div class="fullscreen-nav-overlay" id="fullscreenMenuModal" role="dialog" aria-modal="true" aria-label="Navigation Menu">
+        <div class="fullscreen-nav-header">
+            <span style="font-family: var(--font-main); font-size: 1.4rem; font-weight: 800; letter-spacing: 0.15em; color: var(--color-white);">THE GLASS HOUSE</span>
+            <button type="button" class="overlay-close-btn" id="closeMenuBtn">CLOSE [✕]</button>
+        </div>
+
+        <ul class="fullscreen-links-list">
+            <li><a href="index.html" class="fullscreen-nav-link">Home</a></li>
+            <li><a href="about.html" class="fullscreen-nav-link">About The Villa</a></li>
+            <li><a href="accommodation.html" class="fullscreen-nav-link">Accommodation</a></li>
+            <li><a href="experiences.html" class="fullscreen-nav-link">Experiences</a></li>
+            <li><a href="gallery.html" class="fullscreen-nav-link">Gallery</a></li>
+            <li><a href="location.html" class="fullscreen-nav-link">Location</a></li>
+            <li><a href="#booking" class="fullscreen-nav-link">Book Your Stay</a></li>
+            <li><a href="contact.html" class="fullscreen-nav-link">Contact Concierge</a></li>
+        </ul>
+
+        <div style="text-align: center; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-inv-sub);">
+            <span>Karjat Foothills · 2.5 hrs from Mumbai · WhatsApp: +91 98200 00000</span>
+        </div>
+    </div>
+
+    <!-- FULLSCREEN GALLERY LIGHTBOX -->
+    <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Photo Lightbox">
+        <button type="button" class="lightbox-btn-close" id="lightboxClose">CLOSE [ESC]</button>
+        <button type="button" class="lightbox-nav-btn prev" id="lightboxPrev" aria-label="Previous Image">‹</button>
+        <div class="lightbox-img-wrapper">
+            <img src="" alt="" id="lightboxActiveImg">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+        <button type="button" class="lightbox-nav-btn next" id="lightboxNext" aria-label="Next Image">›</button>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/calendar.js"></script>
+    <script src="assets/js/gallery.js"></script>
+    <script src="assets/js/booking-form.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof VillaCalendar !== 'undefined') {
+                new VillaCalendar({
+                    container: '#villaCalendar',
+                    checkInInput: '#checkInDate',
+                    checkOutInput: '#checkOutDate',
+                    summaryContainer: '#bookingReceipt',
+                    guestsInput: '#adultsCount'
+                });
+            }
+        });
+    </script>
+</body>
+</html>
