@@ -10,13 +10,12 @@
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/images/pool_mountain_view.jpg">
 
-    <!-- Modern Nature Luxury Typography: Plus Jakarta Sans + Playfair Display -->
+    <!-- Modern Architectural Typography: Inter + Outfit -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,15 85,45 85,85 15,85 15,45' fill='none' stroke='%23163B26' stroke-width='6'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -812,23 +811,8 @@
     </div>
 
     <!-- SCRIPTS -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="assets/js/main.js"></script>
-    <script src="assets/js/calendar.js"></script>
-    <script src="assets/js/gallery.js"></script>
-    <script src="assets/js/booking-form.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            if (typeof VillaCalendar !== 'undefined') {
-                new VillaCalendar({
-                    container: '#villaCalendar',
-                    checkInInput: '#checkInDate',
-                    checkOutInput: '#checkOutDate',
-                    summaryContainer: '#bookingReceipt',
-                    guestsInput: '#adultsCount'
-                });
-            }
-        });
-    </script>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/gallery.js" defer></script>
+    <script src="assets/js/booking-form.js" defer></script>
 </body>
 </html>

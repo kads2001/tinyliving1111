@@ -6,7 +6,7 @@
    Typography       : Plus Jakarta Sans (Modern Geometric) + Playfair Display (Luxury Accent)
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+/* Google Fonts (Inter + Outfit) are loaded via <link> in HTML <head> for non-blocking parallel fetch */
 
 /* ==========================================================================
    01 · COLOR TOKENS & NATURE LUXURY PALETTE
@@ -652,7 +652,7 @@ ul {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 20px;
-  align-items: center;
+  align-items: start;
 }
 
 .estate-fact-item {
@@ -2352,41 +2352,37 @@ ul {
   }
   .nav-menu-btn {
     padding: 8px 14px;
-    border: 1px solid rgba(197, 160, 89, 0.45);
-    border-radius: var(--radius-pill);
+    border: 1px solid rgba(255, 255, 255, 0.28);
     background: rgba(255, 255, 255, 0.06);
   }
   .hero-nature-banner {
-    padding-top: 28px;
-    min-height: auto;
+    min-height: 76vh;
+    padding: 64px 0 40px;
   }
   .hero-nature-center {
-    padding: 16px 8px 32px;
+    padding: 0;
   }
   .hero-tag-breadcrumb {
-    font-size: 0.62rem;
-    letter-spacing: 0.14em;
-    padding: 6px 14px;
-    line-height: 1.5;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    padding: 0;
+    line-height: 1.4;
   }
   .hero-nature-title {
-    font-size: clamp(2.8rem, 12vw, 4rem);
+    font-size: clamp(2.5rem, 11vw, 3.6rem);
   }
   .hero-nature-subtitle {
-    letter-spacing: 0.14em;
-    line-height: 1.5;
+    font-size: 0.98rem;
+    letter-spacing: 0;
+    line-height: 1.55;
     margin-bottom: 24px;
   }
-  .hero-middle-row {
-    margin-top: 12px;
-    margin-bottom: 16px;
+  .hero-cta-row {
+    gap: 16px;
   }
-  .hero-floating-card {
-    max-width: 100%;
-    padding: 20px;
-  }
-  .hero-bottom-dock {
-    padding: 24px 20px;
+  .intro-actions {
+    flex-wrap: wrap;
+    gap: 16px;
   }
   .highlights-grid {
     grid-template-columns: 1fr 1fr;
@@ -2401,7 +2397,7 @@ ul {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     padding-bottom: 8px;
-    margin-bottom: 28px;
+    margin-bottom: 24px;
   }
   .filter-tab-btn {
     white-space: nowrap;
@@ -2410,7 +2406,7 @@ ul {
   }
   .gallery-masonry-grid {
     grid-template-columns: 1fr;
-    grid-auto-rows: 240px;
+    grid-auto-rows: 230px;
   }
   .gallery-item.span-2-wide {
     grid-column: span 1;
@@ -2419,33 +2415,26 @@ ul {
     grid-template-columns: 1fr;
   }
   .accommodation-content {
-    padding: 28px 20px;
+    padding: 24px 18px;
+  }
+  .map-embed-wrapper {
+    padding: 24px 18px !important;
+    min-height: auto !important;
   }
   .calendar-card,
   .enquiry-card {
     padding: 22px 16px;
   }
-  .calendar-header-nav {
-    flex-wrap: wrap;
-    gap: 10px;
+  .testimonial-card {
+    padding: 26px 20px;
   }
-  .calendar-month-label {
-    font-size: 1.25rem;
+  .faq-card {
+    padding: 0 18px;
   }
-  .cal-nav-btn {
-    padding: 6px 12px;
-    font-size: 0.65rem;
-  }
-  .cal-days-grid {
-    gap: 4px;
-  }
-  .cal-day-cell {
-    font-size: 0.78rem;
-    border-radius: 6px;
-  }
-  .cal-legend-row {
-    flex-wrap: wrap;
-    gap: 12px;
+  .faq-question-btn {
+    font-size: 1.02rem;
+    padding: 18px 0;
+    gap: 14px;
   }
   .form-row-two {
     grid-template-columns: 1fr;
@@ -2453,7 +2442,7 @@ ul {
   }
   .footer-top-grid {
     grid-template-columns: 1fr;
-    gap: 36px;
+    gap: 32px;
   }
   .footer-bottom-bar {
     flex-direction: column;

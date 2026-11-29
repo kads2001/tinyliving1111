@@ -2,6 +2,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const zlib = require('zlib');
 
 const PORT = 5500;
 const PUBLIC_DIR = __dirname;
@@ -438,9 +439,26 @@ const server = http.createServer(async (req, res) => {
 
     const ext = path.extname(filePath).toLowerCase();
     const contentType = mimeTypes[ext] || 'application/octet-stream';
+    const isMedia = ['.jpg', '.jpeg', '.png', '.webp', '.svg', '.woff', '.woff2'].includes(ext);
+    const cacheControl = isMedia ? 'public, max-age=604800' : 'public, max-age=3600';
+    const compressible = ['.html', '.css', '.js', '.json', '.svg', '.xml', '.txt'].includes(ext);
+    const acceptEncoding = req.headers['accept-encoding'] || '';
 
-    res.writeHead(200, { 'Content-Type': contentType });
-    fs.createReadStream(filePath).pipe(res);
+    if (compressible && acceptEncoding.includes('gzip')) {
+      res.writeHead(200, {
+        'Content-Type': contentType,
+        'Content-Encoding': 'gzip',
+        'Cache-Control': cacheControl,
+        'Vary': 'Accept-Encoding'
+      });
+      fs.createReadStream(filePath).pipe(zlib.createGzip()).pipe(res);
+    } else {
+      res.writeHead(200, {
+        'Content-Type': contentType,
+        'Cache-Control': cacheControl
+      });
+      fs.createReadStream(filePath).pipe(res);
+    }
   });
 });
 
