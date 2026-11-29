@@ -4,26 +4,47 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Sticky Navbar Scroll Transition
+  // 1. Sticky Navbar & Scroll Progress Bar
   const siteNavbar = document.getElementById('villaNavbar');
+  const heroImg = document.getElementById('heroParallaxImg');
+  const heroContent = document.querySelector('.hero-nature-center');
+
+  const progressBar = document.createElement('div');
+  progressBar.className = 'scroll-progress-bar';
+  document.body.appendChild(progressBar);
+
   let isTicking = false;
+
+  const handleScroll = () => {
+    const scrolled = window.scrollY;
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = maxScroll > 0 ? Math.min(100, (scrolled / maxScroll) * 100) : 0;
+    progressBar.style.width = `${progress}%`;
+
+    if (siteNavbar) {
+      siteNavbar.classList.toggle('scrolled', scrolled > 60);
+    }
+
+    if (heroImg && scrolled < window.innerHeight * 1.2) {
+      heroImg.style.transform = `translate3d(0, ${scrolled * 0.24}px, 0) scale(1.04)`;
+    }
+
+    if (heroContent && scrolled < window.innerHeight) {
+      const fade = Math.max(0, 1 - scrolled / (window.innerHeight * 0.65));
+      heroContent.style.opacity = fade.toFixed(3);
+      heroContent.style.transform = `translate3d(0, ${scrolled * 0.14}px, 0)`;
+    }
+  };
 
   window.addEventListener('scroll', () => {
     if (!isTicking) {
       window.requestAnimationFrame(() => {
-        const scrolled = window.scrollY;
-        if (siteNavbar) {
-          if (scrolled > 60) {
-            siteNavbar.classList.add('scrolled');
-          } else {
-            siteNavbar.classList.remove('scrolled');
-          }
-        }
+        handleScroll();
         isTicking = false;
       });
       isTicking = true;
     }
-  });
+  }, { passive: true });
 
   // 2. Fullscreen Mobile Navigation
   const openMenuBtn = document.getElementById('openMenuBtn');
@@ -65,47 +86,33 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // 4. Parallax Hero Effect
-  const heroImg = document.getElementById('heroParallaxImg');
-  if (heroImg) {
-    window.addEventListener('scroll', () => {
-      const scrolled = window.scrollY;
-      if (scrolled < window.innerHeight) {
-        heroImg.style.transform = `translateY(${scrolled * 0.22}px) scale(1.03)`;
+  // 4. Native IntersectionObserver Scroll-Reveal Engine
+  const revealTargets = document.querySelectorAll('[data-aos]');
+  if ('IntersectionObserver' in window && revealTargets.length > 0) {
+    document.documentElement.classList.add('reveal-ready');
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view', 'aos-animate');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      root: null,
+      rootMargin: '0px 0px -50px 0px',
+      threshold: 0.08
+    });
+
+    revealTargets.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.92) {
+        el.classList.add('in-view', 'aos-animate');
+      } else {
+        revealObserver.observe(el);
       }
     });
-  }
-
-  // 5. AOS (Animate On Scroll) Initialization & Dynamic Fallback Engine
-  if (typeof window.AOS !== 'undefined') {
-    window.AOS.init({
-      duration: 800,
-      easing: 'ease-out-cubic',
-      once: true,
-      offset: 60
-    });
   } else {
-    // Highly performant native IntersectionObserver fallback
-    const aosElements = document.querySelectorAll('[data-aos]');
-    if ('IntersectionObserver' in window) {
-      const aosObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('aos-animate');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, {
-        root: null,
-        rootMargin: '0px 0px -40px 0px',
-        threshold: 0.08
-      });
-
-      aosElements.forEach(el => aosObserver.observe(el));
-    } else {
-      // Fallback for older browsers
-      aosElements.forEach(el => el.classList.add('aos-animate'));
-    }
+    revealTargets.forEach(el => el.classList.add('in-view', 'aos-animate'));
   }
 });
 
