@@ -62,16 +62,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Direct WhatsApp Enquiry button
-  if (btnWhatsApp) {
-    btnWhatsApp.addEventListener('click', () => {
-      const checkIn = document.getElementById('checkInDate')?.value || 'Upcoming';
-      const checkOut = document.getElementById('checkOutDate')?.value || 'TBD';
-      const guests = document.getElementById('adultsCount')?.value || '8';
-      const name = document.getElementById('guestFullName')?.value.trim() || 'Guest';
+  // Direct WhatsApp Enquiry buttons (inline & drawer forms)
+  const whatsAppBtns = document.querySelectorAll('#btnWhatsAppInquiry, .drawer-whatsapp-btn');
+  whatsAppBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const scope = btn.closest('form') || document;
+      const checkIn = scope.querySelector('#checkInDate, input[name="checkIn"]')?.value || 'Upcoming';
+      const checkOut = scope.querySelector('#checkOutDate, input[name="checkOut"]')?.value || 'TBD';
+      const guests = scope.querySelector('#adultsCount, select[name="adults"]')?.value || '8';
+      const name = scope.querySelector('#guestFullName, input[name="guestName"]')?.value.trim() || 'Guest';
 
       const msg = encodeURIComponent(
-        `Hello Glass House Estate! I am planning a private luxury getaway to your Karjat villa.\n\n` +
+        `Hello The Tiny Living! I am planning a private getaway to your Karjat estate.\n\n` +
         `Guest Name: ${name}\n` +
         `Dates: ${checkIn} to ${checkOut}\n` +
         `Total Guests: ${guests}\n\n` +
@@ -80,7 +82,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       window.open(`https://wa.me/919820012345?text=${msg}`, '_blank');
     });
-  }
+  });
 
   function showConfirmationModal(booking, quote, whatsappUrl) {
     const modalHtml = `

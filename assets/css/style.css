@@ -1923,6 +1923,8 @@ ul {
   width: 100%;
   max-width: 100%;
   margin: 0 auto;
+  column-count: 2;
+  column-gap: 16px;
 }
 
 .faq-card {
@@ -1932,6 +1934,7 @@ ul {
   padding: 0 28px;
   background-color: var(--color-white);
   transition: border-color var(--transition-fast);
+  break-inside: avoid;
 }
 
 .faq-question-btn {
@@ -2091,6 +2094,33 @@ ul {
   max-width: 360px;
 }
 
+.footer-social-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.footer-social-link {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-inv-sub);
+  background: rgba(255, 255, 255, 0.04);
+  transition: all var(--transition-fast);
+}
+
+.footer-social-link:hover {
+  color: var(--color-white);
+  border-color: var(--color-white);
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+
 .footer-col-title {
   font-family: var(--font-main);
   font-size: 0.72rem;
@@ -2130,33 +2160,59 @@ ul {
 }
 
 /* ==========================================================================
-   21 · FLOATING WHATSAPP PILL BUTTON
+   21 · FLOATING WHATSAPP & MOVE TO TOP BUTTONS
    ========================================================================== */
-.floating-whatsapp-trigger {
+.floating-actions-stack {
   position: fixed;
   bottom: 24px;
   right: 24px;
   z-index: 99;
-  background-color: var(--color-forest-dark);
-  color: var(--color-white);
-  border: 1.5px solid rgba(255, 255, 255, 0.35);
-  border-radius: var(--radius-pill);
-  padding: 12px 22px;
-  display: inline-flex;
+  display: flex;
+  flex-direction: column;
   align-items: center;
   gap: 10px;
-  font-family: var(--font-main);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  box-shadow: var(--shadow-float);
-  transition: all var(--transition-fast);
+}
+
+.floating-whatsapp-trigger {
+  width: 52px;
+  height: 52px;
+  background-color: #25D366;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
   cursor: pointer;
 }
 
 .floating-whatsapp-trigger:hover {
-  background: var(--color-gold);
+  background-color: #20BD5A;
+  color: #FFFFFF;
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 10px 24px rgba(37, 211, 102, 0.45);
+}
+
+.floating-top-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--color-forest-dark);
+  color: var(--color-white);
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-float);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.floating-top-btn:hover {
+  background-color: var(--color-gold);
   color: var(--color-forest-dark);
   border-color: var(--color-gold-light);
   transform: translateY(-2px);
@@ -2255,6 +2311,14 @@ ul {
   transform: translateY(28px);
 }
 
+.reveal-ready [data-aos="fade-left"]:not(.in-view) {
+  transform: translateX(28px);
+}
+
+.reveal-ready [data-aos="fade-right"]:not(.in-view) {
+  transform: translateX(-28px);
+}
+
 [data-aos] {
   transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -2263,6 +2327,80 @@ ul {
 [data-aos].aos-animate {
   opacity: 1 !important;
   transform: translate(0, 0) scale(1) !important;
+}
+
+/* ==========================================================================
+   23B · RIGHT-SIDE BOOKING DRAWER MODAL
+   ========================================================================== */
+.booking-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(16, 16, 15, 0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-normal), visibility var(--transition-normal);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.booking-drawer-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.booking-drawer {
+  width: 100%;
+  max-width: 620px;
+  height: 100%;
+  background: var(--color-forest-dark);
+  color: var(--color-white);
+  border-left: 1px solid rgba(197, 160, 89, 0.25);
+  padding: clamp(24px, 4vw, 40px);
+  overflow-y: auto;
+  transform: translateX(100%);
+  transition: transform 0.42s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-shadow: -16px 0 48px rgba(0, 0, 0, 0.45);
+}
+
+.booking-drawer-overlay.active .booking-drawer {
+  transform: translateX(0);
+}
+
+.booking-drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.booking-drawer-close {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: var(--color-white);
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+}
+
+.booking-drawer-close:hover {
+  background: var(--color-white);
+  color: var(--color-forest-dark);
+  border-color: var(--color-white);
 }
 
 /* ==========================================================================
@@ -2345,6 +2483,9 @@ ul {
   }
   .testimonials-grid {
     grid-template-columns: 1fr;
+  }
+  .faq-accordion-wrap {
+    column-count: 1;
   }
 }
 
@@ -2468,12 +2609,8 @@ ul {
     flex-direction: column;
     text-align: center;
   }
-  .floating-whatsapp-trigger span.label {
-    display: none;
-  }
-  .floating-whatsapp-trigger {
+  .floating-actions-stack {
     bottom: 16px;
     right: 16px;
-    padding: 12px;
   }
 }

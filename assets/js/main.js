@@ -6,7 +6,6 @@
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Sticky Navbar & Scroll Progress Bar
   const siteNavbar = document.getElementById('villaNavbar');
-  const heroImg = document.getElementById('heroParallaxImg');
   const heroContent = document.querySelector('.hero-nature-center');
 
   const progressBar = document.createElement('div');
@@ -23,10 +22,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (siteNavbar) {
       siteNavbar.classList.toggle('scrolled', scrolled > 60);
-    }
-
-    if (heroImg && scrolled < window.innerHeight * 1.2) {
-      heroImg.style.transform = `translate3d(0, ${scrolled * 0.24}px, 0) scale(1.04)`;
     }
 
     if (heroContent && scrolled < window.innerHeight) {
@@ -104,6 +99,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     revealTargets.forEach(el => {
+      const delay = el.getAttribute('data-aos-delay');
+      if (delay) {
+        el.style.transitionDelay = `${delay}ms`;
+      }
       const rect = el.getBoundingClientRect();
       if (rect.top < window.innerHeight * 0.92) {
         el.classList.add('in-view', 'aos-animate');
@@ -113,6 +112,39 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   } else {
     revealTargets.forEach(el => el.classList.add('in-view', 'aos-animate'));
+  }
+
+  // 5. Right-Side Booking Drawer Modal
+  const bookingDrawerOverlay = document.getElementById('bookingDrawerOverlay');
+  const closeBookingDrawerBtn = document.getElementById('closeBookingDrawerBtn');
+  const bookingDrawerTriggers = document.querySelectorAll('.nav-book-pill, [data-open-booking-drawer]');
+
+  function openBookingDrawer(e) {
+    if (!bookingDrawerOverlay) return;
+    if (e) e.preventDefault();
+    bookingDrawerOverlay.classList.add('active');
+    bookingDrawerOverlay.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeBookingDrawer() {
+    if (!bookingDrawerOverlay) return;
+    bookingDrawerOverlay.classList.remove('active');
+    bookingDrawerOverlay.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  if (bookingDrawerOverlay) {
+    bookingDrawerTriggers.forEach(trigger => trigger.addEventListener('click', openBookingDrawer));
+    closeBookingDrawerBtn?.addEventListener('click', closeBookingDrawer);
+    bookingDrawerOverlay.addEventListener('click', (e) => {
+      if (e.target === bookingDrawerOverlay) closeBookingDrawer();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && bookingDrawerOverlay.classList.contains('active')) {
+        closeBookingDrawer();
+      }
+    });
   }
 });
 
