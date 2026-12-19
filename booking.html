@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Check Availability &amp; Reserve · The Glass House Estate Karjat</title>
-    <meta name="description" content="Check real-time availability and submit your private reservation enquiry for The Glass House Estate Karjat. Transparent rates, calendar date selection, and instant WhatsApp concierge.">
-    <meta property="og:title" content="Check Availability &amp; Reserve · The Glass House Estate Karjat">
-    <meta property="og:description" content="Direct booking engine for The Glass House Estate. Select dates, verify live availability, and request your private mountain stay.">
+    <title>Book Your Stay | The Glass House, Karjat</title>
+    <meta name="description" content="Request your dates for a private villa stay at The Glass House, Karjat. Reply on WhatsApp within a few hours.">
+    <meta property="og:title" content="Book Your Stay | The Glass House, Karjat">
+    <meta property="og:description" content="Request your dates for a private villa stay at The Glass House, Karjat. Reply on WhatsApp within a few hours.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/images/pool_mountain_view.jpg">
 
@@ -16,11 +16,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/preloader.css">
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="icon" type="image/svg+xml" href="assets/images/logo-dark.svg">
     <script async src="http://localhost:3000/tracker.js" data-site-id="kads_7367acbe0281"></script>
 </head>
 <body>
+    <script src="assets/js/preloader.js"></script>
 
     <!-- 01 · TOP NAVIGATION -->
     <header class="villa-navbar" id="villaNavbar" aria-label="Main Navigation">
@@ -30,8 +32,8 @@
                     <img src="assets/images/logo-white.svg" alt="Tiny Living" class="brand-logo-img">
                 </div>
                 <div class="nav-brand-text">
-                    <span class="nav-brand-title">TINY LIVING</span>
-                    <span class="nav-brand-sub">MOUNTAIN ESTATE · KARJAT</span>
+                    <span class="nav-brand-title">THE GLASS HOUSE</span>
+                    <span class="nav-brand-sub">BY TINY LIVING · KARJAT</span>
                 </div>
             </a>
 
@@ -66,10 +68,30 @@
             <div class="hero-bg-overlay"></div>
         </div>
 
-        <div class="hero-inner-content" data-aos="fade-up" data-aos-duration="1000">
-            <span class="hero-tag-breadcrumb">DIRECT RESERVATIONS · EXCLUSIVE SOLE HIRE</span>
-            <h1 class="hero-inner-title">Plan Your Stay</h1>
-            <p class="hero-inner-subtitle">Select your dates below to verify real-time availability and receive an immediate reservation summary.</p>
+        <div class="hero-inner-content" data-aos="fade-up" data-aos-duration="900">
+            <span class="hero-tag-breadcrumb">RESERVATIONS</span>
+            <h1 class="hero-inner-title">Reserve the mountain.</h1>
+            <p class="hero-inner-subtitle">Send us your dates. We reply on WhatsApp within a few hours, usually sooner.</p>
+        </div>
+    </section>
+
+    <!-- 02B · HOW IT WORKS -->
+    <section style="background-color: var(--color-white); border-bottom: 1px solid var(--border-subtle); padding: 40px 0;" aria-label="How booking works">
+        <div class="villa-container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px;">
+                <div>
+                    <span class="section-eyebrow" style="margin-bottom: 6px;">1. Request</span>
+                    <p style="font-size: 0.94rem; color: var(--text-muted); margin: 0;">Tell us your dates and group size. No payment now.</p>
+                </div>
+                <div>
+                    <span class="section-eyebrow" style="margin-bottom: 6px;">2. Confirm</span>
+                    <p style="font-size: 0.94rem; color: var(--text-muted); margin: 0;">We check availability and share the details and rates on WhatsApp.</p>
+                </div>
+                <div>
+                    <span class="section-eyebrow" style="margin-bottom: 6px;">3. Arrive</span>
+                    <p style="font-size: 0.94rem; color: var(--text-muted); margin: 0;">Pay the advance to hold your dates. We handle the rest.</p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -126,7 +148,12 @@
                 <!-- Right: Enquiry Form & Rate Summary -->
                 <div class="booking-form-panel" data-aos="fade-left" data-aos-duration="800">
                     <h3 class="panel-title">Reservation Details</h3>
-                    <p class="panel-subtitle">This is a reservation request. You will receive an instant reference ID and WhatsApp concierge confirmation.</p>
+                    <p class="panel-subtitle">Thank you — we will message you on WhatsApp within a few hours to confirm dates and answer anything you would like to know.</p>
+                    <p style="font-size: 0.82rem; color: var(--text-light); margin-top: 8px; line-height: 1.6;">
+                        • Private estate. One party at a time.<br>
+                        • Free rescheduling or an 80% refund if you cancel 14 or more days before arrival.<br>
+                        • Your details are used only to reply to your request.
+                    </p>
 
                     <form id="bookingEnquiryForm" class="enquiry-form-element" novalidate>
                         <div class="form-row-two">
@@ -270,8 +297,8 @@
                             <img src="assets/images/logo-white.svg" alt="Tiny Living" class="brand-logo-img">
                         </div>
                         <div class="nav-brand-text">
-                            <span class="nav-brand-title" style="color: var(--color-white);">TINY LIVING</span>
-                            <span class="nav-brand-sub" style="color: var(--text-inv-sub);">MOUNTAIN ESTATE · KARJAT</span>
+                            <span class="nav-brand-title" style="color: var(--color-white);">THE GLASS HOUSE</span>
+                            <span class="nav-brand-sub" style="color: var(--text-inv-sub);">BY TINY LIVING · KARJAT</span>
                         </div>
                     </a>
                     <p>

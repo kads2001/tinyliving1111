@@ -1,0 +1,167 @@
+/* ==========================================================================
+   SIGNATURE ARCHITECTURAL LOGO PRELOADER
+   Draws the Tiny Living house mark stroke-by-stroke, then curtains away.
+   ========================================================================== */
+
+.tl-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background-color: #121211;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  opacity: 1;
+  visibility: visible;
+  transition: transform 0.85s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.6s ease, visibility 0.85s ease;
+  will-change: transform, opacity;
+  pointer-events: all;
+}
+
+.tl-preloader.is-leaving {
+  transform: translateY(-100%);
+  opacity: 0.98;
+  pointer-events: none;
+}
+
+.tl-preloader.is-done {
+  display: none !important;
+}
+
+.tl-preloader-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  transition: opacity 0.4s ease, transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tl-preloader.is-leaving .tl-preloader-inner {
+  opacity: 0;
+  transform: translateY(-22px);
+}
+
+.tl-preloader-logo {
+  width: clamp(96px, 14vw, 132px);
+  height: auto;
+  overflow: visible;
+}
+
+/* Outer house stroke draws first */
+.tl-stroke-house {
+  stroke-dasharray: 340;
+  stroke-dashoffset: 340;
+  animation: tlDrawStroke 1.15s cubic-bezier(0.65, 0, 0.35, 1) 0.1s forwards;
+}
+
+/* Center 't' stem drops from apex */
+.tl-stroke-stem {
+  stroke-dasharray: 90;
+  stroke-dashoffset: 90;
+  animation: tlDrawStroke 0.65s cubic-bezier(0.65, 0, 0.35, 1) 0.65s forwards;
+}
+
+/* 'iny' and 'iving' letters reveal softly */
+.tl-logo-text {
+  opacity: 0;
+  transform: translateX(-6px);
+  animation: tlFadeText 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.98s forwards;
+}
+
+.tl-logo-text.tl-text-two {
+  animation-delay: 1.12s;
+}
+
+.tl-preloader-caption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  opacity: 0;
+  transform: translateY(8px);
+  animation: tlFadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 1.05s forwards;
+}
+
+.tl-preloader-brand {
+  font-family: 'Outfit', 'Inter', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+
+.tl-preloader-sub {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(212, 209, 202, 0.72);
+}
+
+/* Minimal hairline progress sweep */
+.tl-preloader-line {
+  width: 120px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+  position: relative;
+  opacity: 0;
+  animation: tlLineShow 0.3s ease 0.2s forwards;
+}
+
+.tl-preloader-line::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #FFFFFF;
+  transform: scaleX(0);
+  transform-origin: left center;
+  animation: tlProgressFill 1.55s cubic-bezier(0.4, 0, 0.2, 1) 0.2s forwards;
+}
+
+@keyframes tlDrawStroke {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes tlFadeText {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes tlFadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tlLineShow {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes tlProgressFill {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* Subtle architectural ambient reveal for body scroll lock during loader */
+body.tl-loading {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-preloader {
+    display: none !important;
+  }
+}
