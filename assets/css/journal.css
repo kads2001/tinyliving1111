@@ -1,0 +1,361 @@
+/* ==========================================================================
+   JOURNAL / SLOW LIVING PAGE (@tinyliving.in)
+   Clean, Minimal, Editorial Styles using site tokens from style.css
+   ========================================================================== */
+
+.jr-ig-bar {
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 28px 0;
+}
+
+.jr-ig-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.jr-ig-profile {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.jr-ig-avatar {
+  width: 60px;
+  height: 60px;
+  background-color: var(--color-forest-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 10px;
+}
+
+.jr-ig-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.jr-ig-meta h2 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-main);
+  line-height: 1.2;
+}
+
+.jr-ig-meta p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.jr-highlights-strip {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.jr-highlight-chip {
+  padding: 8px 16px;
+  border: 1px solid var(--border-light);
+  background-color: var(--color-offwhite);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  transition: all var(--transition-fast);
+}
+
+.jr-highlight-chip:hover {
+  background-color: var(--color-forest-dark);
+  border-color: var(--color-forest-dark);
+  color: var(--color-white);
+}
+
+/* Editorial Stories Grid */
+.jr-stories-section {
+  background-color: var(--color-offwhite);
+  padding: clamp(56px, 7vw, 96px) 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.jr-stories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.jr-story-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.jr-story-card:hover {
+  border-color: var(--text-main);
+  transform: translateY(-3px);
+}
+
+.jr-story-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--color-surface-light);
+}
+
+.jr-story-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+
+.jr-story-card:hover .jr-story-media img {
+  transform: scale(1.04);
+}
+
+.jr-story-body {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.jr-story-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-light);
+}
+
+.jr-story-title {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--text-main);
+  line-height: 1.25;
+}
+
+.jr-story-text {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+/* 48-Hour Slow Weekend Itinerary (Dark Section) */
+.jr-rhythm-section {
+  background-color: var(--color-forest-dark);
+  color: var(--color-white);
+  padding: clamp(60px, 7vw, 100px) 0;
+}
+
+.jr-rhythm-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.jr-season-tabs {
+  display: inline-flex;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.jr-tab-btn {
+  background: transparent;
+  border: none;
+  border-right: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--text-inv-sub);
+  font-family: var(--font-main);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 12px 22px;
+  cursor: pointer;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.jr-tab-btn:last-child {
+  border-right: none;
+}
+
+.jr-tab-btn:hover {
+  color: var(--color-white);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.jr-tab-btn.active {
+  background-color: var(--color-white);
+  color: var(--color-forest-dark);
+}
+
+.jr-season-panel {
+  display: none;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.jr-season-panel.active {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  animation: jrFade 0.35s var(--ease);
+}
+
+@keyframes jrFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.jr-day-col {
+  padding: clamp(28px, 3.5vw, 40px);
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.jr-day-col:last-child {
+  border-right: none;
+}
+
+.jr-day-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-gold-light);
+}
+
+.jr-day-title {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--color-white);
+  line-height: 1.25;
+}
+
+.jr-day-desc {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--text-inv-sub);
+}
+
+/* Instagram Postcards Grid */
+.jr-feed-section {
+  background-color: var(--color-white);
+  padding: clamp(56px, 7vw, 96px) 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.jr-feed-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.jr-feed-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.jr-feed-tile {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--color-surface-light);
+}
+
+.jr-feed-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+
+.jr-feed-tile:hover img {
+  transform: scale(1.06);
+}
+
+.jr-feed-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 20px 16px 14px;
+  background: linear-gradient(transparent, rgba(22, 22, 21, 0.85));
+  color: var(--color-white);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.jr-feed-tile:hover .jr-feed-caption {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .jr-stories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .jr-season-panel.active {
+    grid-template-columns: 1fr;
+  }
+
+  .jr-day-col {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .jr-day-col:last-child {
+    border-bottom: none;
+  }
+
+  .jr-feed-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .jr-season-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .jr-tab-btn {
+    padding: 11px 8px;
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-align: center;
+  }
+}
