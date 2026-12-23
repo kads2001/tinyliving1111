@@ -1,0 +1,401 @@
+{
+  "villa": {
+    "name": "The Glass House Estate",
+    "tagline": "Private Luxury Mountain Villa · Karjat",
+    "location": "Karjat, Maharashtra, India",
+    "coordinates": "18.9102° N, 73.3283° E",
+    "elevation": "420m above sea level",
+    "distanceMumbai": "78 km (2.5 hrs via Shedung Toll / Mumbai-Pune Expressway)",
+    "distancePune": "102 km (3.0 hrs via Bhor Ghat)",
+    "nearestStation": "Karjat Junction (22 km / 25 mins)",
+    "nearestAirport": "Navi Mumbai Int'l Airport (58 km) / Mumbai CSMIA (84 km)",
+    "phone": "+91 98200 12345",
+    "whatsapp": "919820012345",
+    "email": "stay@theglasshousekarjat.com",
+    "specs": {
+      "bedrooms": 4,
+      "bathrooms": 5,
+      "maxGuests": 12,
+      "area": "12 Private Acres",
+      "pool": "40-ft Private Infinity Pool",
+      "views": "360° Sahyadri Mountain Escarpment"
+    },
+    "rates": {
+      "weekday": 28000,
+      "weekend": 38000,
+      "extraGuest": 2500,
+      "baseGuests": 8,
+      "cleaningFee": 2000,
+      "taxesPercent": 12,
+      "minStayWeekend": 2,
+      "minStayWeekday": 1
+    }
+  },
+  "rooms": [
+    {
+      "id": "master-suite-1",
+      "name": "The Sahyadri Panorama Master Suite",
+      "level": "Upper Level · Eastern Wing",
+      "bed": "Custom Teakwood King Bed",
+      "occupancy": "2 Adults + 1 Child",
+      "size": "650 sq.ft. + 200 sq.ft. Private Deck",
+      "bathroom": "Attached open-sky stone bathroom with rain shower & soaking tub",
+      "image": "assets/images/cottage_bedroom.jpg",
+      "features": [
+        "Floor-to-ceiling glass mountain view",
+        "Private timber deck with sun loungers",
+        "Egyptian cotton 500-TC linen",
+        "Daikin silent air-conditioning",
+        "Marshall Bluetooth speaker"
+      ]
+    },
+    {
+      "id": "master-suite-2",
+      "name": "The Garden Poolside Suite",
+      "level": "Ground Level · Direct Pool Access",
+      "bed": "King Canopy Teak Bed",
+      "occupancy": "2 Adults",
+      "size": "580 sq.ft.",
+      "bathroom": "Ensuite volcanic basalt bathroom with monsoon shower",
+      "image": "assets/images/cottage_exterior.jpg",
+      "features": [
+        "Direct sliding door to infinity pool deck",
+        "Handcrafted writing desk",
+        "Walk-in wardrobe",
+        "Garden lawn access",
+        "In-room safe"
+      ]
+    },
+    {
+      "id": "master-suite-3",
+      "name": "The Valley View Verandah Suite",
+      "level": "Upper Level · Western Wing",
+      "bed": "King Platform Bed",
+      "occupancy": "2 Adults",
+      "size": "520 sq.ft.",
+      "bathroom": "Attached modern bathroom with river-rock vanity",
+      "image": "assets/images/stone_bath.jpg",
+      "features": [
+        "Sunset escarpment vistas",
+        "Private shaded verandah with daybed",
+        "Artisanal woven armchairs",
+        "Organic forest botanical toiletries"
+      ]
+    },
+    {
+      "id": "mezzanine-suite-4",
+      "name": "The Stargaze Loft Family Suite",
+      "level": "Mezzanine Level · Cathedral Ceilings",
+      "bed": "Two Queen Beds (Family Room)",
+      "occupancy": "4 Guests",
+      "size": "720 sq.ft.",
+      "bathroom": "Ensuite double-vanity bathroom",
+      "image": "assets/images/villa_living_room.jpg",
+      "features": [
+        "Cathedral timber beamed ceilings",
+        "Astronomical stargazing telescope",
+        "Board games & reading library",
+        "Panoramic canyon windows"
+      ]
+    }
+  ],
+  "amenities": [
+    {
+      "name": "40-ft Private Infinity Pool",
+      "desc": "Clean mountain water pool with basalt coping and uninterrupted valley horizon.",
+      "icon": "waves"
+    },
+    {
+      "name": "Dedicated Resident Chef",
+      "desc": "Custom home-style Maharashtrian, North Indian, and continental meals prepared fresh.",
+      "icon": "chef"
+    },
+    {
+      "name": "High-Speed Fibre Wi-Fi",
+      "desc": "150 Mbps dedicated connection across all bedrooms, decks, and poolside.",
+      "icon": "wifi"
+    },
+    {
+      "name": "Central Silent Air Conditioning",
+      "desc": "Individual climate control in all 4 bedrooms and the double-height living lounge.",
+      "icon": "ac"
+    },
+    {
+      "name": "100% Automatic Generator Backup",
+      "desc": "Zero power interruption during Western Ghats seasonal rains and storms.",
+      "icon": "bolt"
+    },
+    {
+      "name": "Stone Bonfire & BBQ Circle",
+      "desc": "Evening open campfire setup under the Milky Way with firewood and skewers.",
+      "icon": "flame"
+    },
+    {
+      "name": "Private Gated Parking (8 Cars)",
+      "desc": "Secure on-site covered and open parking with 24/7 security gatekeeper.",
+      "icon": "car"
+    },
+    {
+      "name": "12 Acres Private Nature Trails",
+      "desc": "Private seasonal waterfall trail, freshwater stream dip, and birdwatching meadow.",
+      "icon": "tree"
+    }
+  ],
+  "experiences": [
+    {
+      "title": "Private Infinity Pool & Valley Sundowners",
+      "category": "Poolside Serenity",
+      "desc": "Float at the edge of the escarpment as sunset paints the Western Ghats in gold and violet. Handcrafted coolers and afternoon snacks served poolside.",
+      "image": "assets/images/pool_mountain_view.jpg"
+    },
+    {
+      "title": "Farm-to-Verandah Private Dining",
+      "category": "Culinary Heritage",
+      "desc": "Fresh jowar and bajra bhakris baked on clay tawa, slow-simmered farm lentils, organic village vegetables, and outdoor candlelight dinners on the teak deck.",
+      "image": "assets/images/home_cooked_meal.jpg"
+    },
+    {
+      "title": "Evening Bonfire & Sahyadri Stargazing",
+      "category": "Night Rituals",
+      "desc": "Zero light pollution from cities allows a breathtaking view of the Milky Way. Cozy woolen shawls, crackling firewood, and roasted sweet corn by the fire.",
+      "image": "assets/images/slow_campfire.jpg"
+    },
+    {
+      "title": "Perennial Mountain Stream & Cascade Dip",
+      "category": "Wild Nature",
+      "desc": "Wander down a private stone-stepped path shaded by wild banana trees and ferns to our crystal-clear natural rock pool and cascade.",
+      "image": "assets/images/banana_circle.jpg"
+    },
+    {
+      "title": "Morning Deck Yoga & Sound Meditation",
+      "category": "Wellness",
+      "desc": "Awaken with the mountain mist. Elevated wooden pavilion surrounded by whispering giant bamboo, organic jute mats, and calming valley breezes.",
+      "image": "assets/images/outdoor_yoga.jpg"
+    },
+    {
+      "title": "Intimate Celebrations & Family Gatherings",
+      "category": "Gatherings",
+      "desc": "An exclusive private estate with no other guests. Perfect for milestone anniversaries, intimate birthdays, and unhurried family reunions.",
+      "image": "assets/images/karjat_meadow.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g1",
+      "title": "Infinity Pool Overlooking Sahyadris",
+      "category": "Swimming Pool",
+      "image": "assets/images/pool_mountain_view.jpg"
+    },
+    {
+      "id": "g2",
+      "title": "Double-Height Glass Living Lounge",
+      "category": "Interiors",
+      "image": "assets/images/villa_living_room.jpg"
+    },
+    {
+      "id": "g3",
+      "title": "Villa Architecture & Blooming Trellis",
+      "category": "Exterior",
+      "image": "assets/images/cottage_exterior.jpg"
+    },
+    {
+      "id": "g4",
+      "title": "Sahyadri Panorama Master Bedroom",
+      "category": "Bedrooms",
+      "image": "assets/images/cottage_bedroom.jpg"
+    },
+    {
+      "id": "g5",
+      "title": "Volcanic Stone Escarpment Landscape",
+      "category": "Nature and Views",
+      "image": "assets/images/canyon_hero.jpg"
+    },
+    {
+      "id": "g6",
+      "title": "Open-Air River Stone Bath Pavilion",
+      "category": "Interiors",
+      "image": "assets/images/stone_bath.jpg"
+    },
+    {
+      "id": "g7",
+      "title": "Twilight Stone Campfire Circle",
+      "category": "Dining and Experiences",
+      "image": "assets/images/slow_campfire.jpg"
+    },
+    {
+      "id": "g8",
+      "title": "Home-Cooked Farm Dining on Verandah",
+      "category": "Dining and Experiences",
+      "image": "assets/images/home_cooked_meal.jpg"
+    },
+    {
+      "id": "g9",
+      "title": "Freshwater Cascade & Banana Grove",
+      "category": "Nature and Views",
+      "image": "assets/images/banana_circle.jpg"
+    },
+    {
+      "id": "g10",
+      "title": "Morning Deck Yoga & Meditation",
+      "category": "Dining and Experiences",
+      "image": "assets/images/outdoor_yoga.jpg"
+    },
+    {
+      "id": "g11",
+      "title": "Karjat Autumn Meadow Escarpment",
+      "category": "Nature and Views",
+      "image": "assets/images/karjat_meadow.jpg"
+    },
+    {
+      "id": "g12",
+      "title": "Artistic Sketching by the Lake",
+      "category": "Nature and Views",
+      "image": "assets/images/client_feed_1.png"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Rajiv & Ananya Singhania",
+      "city": "South Mumbai",
+      "rating": 5,
+      "date": "October 2026",
+      "review": "The Glass House is by far the most exquisite private villa in Karjat. The infinity pool looking straight into the misty escarpments, combined with the resident chef's Maharashtrian thali, made our 15th anniversary unforgettable. Utter privacy and absolute luxury."
+    },
+    {
+      "name": "Dr. Sameer Kulkarni & Family",
+      "city": "Kothrud, Pune",
+      "rating": 5,
+      "date": "September 2026",
+      "review": "Just a 3-hour smooth drive from Pune. Having the entire 12-acre property to ourselves meant our children could explore the stream and lawn freely while we enjoyed coffee on the verandah. The bedrooms feel like a five-star international retreat."
+    },
+    {
+      "name": "Pooja Mehta & Friends",
+      "city": "Bandra, Mumbai",
+      "rating": 5,
+      "date": "August 2026",
+      "review": "The monsoon view from the double-height living room is surreal—clouds literally drift right past the glass doors. The night campfire with stargazing was the highlight of our weekend getaway."
+    }
+  ],
+  "faqs": [
+    {
+      "category": "Check-in & Timings",
+      "q": "What are the check-in and check-out timings?",
+      "a": "Check-in is from 02:00 PM onwards, and check-out is by 11:00 AM. Early check-in or late check-out is subject to availability and prior confirmation with the villa manager."
+    },
+    {
+      "category": "Occupancy",
+      "q": "What is the maximum guest capacity of the villa?",
+      "a": "The villa has 4 spacious master bedrooms and comfortably accommodates up to 8 adults on existing beds, with extra rollaway mattresses and bedding available to host up to 12 guests total."
+    },
+    {
+      "category": "Dining & Chef",
+      "q": "Are meals provided at the villa?",
+      "a": "Yes! We have an experienced full-time resident chef and kitchen team. Wholesome home-cooked farm meals (Maharashtrian, North Indian, barbecue, and custom dietary requests including Jain food) can be pre-arranged on an ingredients-at-actuals basis or fixed meal package."
+    },
+    {
+      "category": "Swimming Pool",
+      "q": "Is the swimming pool private and heated?",
+      "a": "The 40-ft infinity pool is 100% private and exclusively reserved for your group. It uses clean, filtered mountain water and is maintained daily. Proper swimwear is requested."
+    },
+    {
+      "category": "Pets Policy",
+      "q": "Is the villa pet-friendly?",
+      "a": "Yes, we warmly welcome well-mannered pets! Our 12-acre enclosed estate offers ample open lawns for pets to run freely. Please inform us during booking so our caretakers can prepare."
+    },
+    {
+      "category": "Connectivity",
+      "q": "Is there Wi-Fi for work or streaming?",
+      "a": "Yes. We have high-speed dedicated optical fibre Wi-Fi (150 Mbps) with battery and automatic generator backup, ensuring uninterrupted connectivity across the living areas and bedrooms."
+    },
+    {
+      "category": "Booking & Cancellation",
+      "q": "What is the cancellation and refund policy?",
+      "a": "Full refund (less 5% processing fee) for cancellations made 14 days or more before check-in. 50% refund for cancellations between 7 and 14 days before check-in. Cancellations within 7 days are non-refundable but date rescheduling is supported subject to availability."
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b-1793471938834",
+      "refId": "KV-2026-9370",
+      "guestName": "Rohan Mehra",
+      "phone": "+91 98201 99999",
+      "email": "rohan.mehra@example.com",
+      "checkIn": "2026-11-20",
+      "checkOut": "2026-11-22",
+      "adults": 6,
+      "children": 0,
+      "totalGuests": 6,
+      "nights": 2,
+      "ratePerNight": 38000,
+      "totalAmount": 87360,
+      "status": "confirmed",
+      "notes": "Celebrating 10th anniversary with family",
+      "createdAt": "2026-10-31T18:38:58.835Z",
+      "updatedAt": "2026-10-31T18:38:58.959Z"
+    },
+    {
+      "id": "b-101",
+      "refId": "KV-2026-7842",
+      "guestName": "Vikramaditya Oberoi",
+      "phone": "+91 98111 22334",
+      "email": "vikram.oberoi@example.com",
+      "checkIn": "2026-11-06",
+      "checkOut": "2026-11-08",
+      "adults": 6,
+      "children": 2,
+      "totalGuests": 8,
+      "nights": 2,
+      "ratePerNight": 38000,
+      "totalAmount": 76000,
+      "status": "confirmed",
+      "notes": "Family weekend getaway. Requested Jain meal arrangement for grandparents.",
+      "createdAt": "2026-10-28T14:20:00Z"
+    },
+    {
+      "id": "b-102",
+      "refId": "KV-2026-8193",
+      "guestName": "Meera Sen",
+      "phone": "+91 98222 33445",
+      "email": "meera.sen@example.com",
+      "checkIn": "2026-11-14",
+      "checkOut": "2026-11-16",
+      "adults": 4,
+      "children": 0,
+      "totalGuests": 4,
+      "nights": 2,
+      "ratePerNight": 38000,
+      "totalAmount": 76000,
+      "status": "confirmed",
+      "notes": "Couples retreat. Requested evening campfire setup.",
+      "createdAt": "2026-10-29T10:15:00Z"
+    },
+    {
+      "id": "b-103",
+      "refId": "KV-2026-9041",
+      "guestName": "Aditya Rao",
+      "phone": "+91 98333 44556",
+      "email": "aditya.rao@example.com",
+      "checkIn": "2026-11-20",
+      "checkOut": "2026-11-22",
+      "adults": 8,
+      "children": 2,
+      "totalGuests": 10,
+      "nights": 2,
+      "ratePerNight": 43000,
+      "totalAmount": 86000,
+      "status": "pending",
+      "notes": "Birthday celebration. Inquired about resident chef barbecue menu.",
+      "createdAt": "2026-10-31T09:30:00Z"
+    }
+  ],
+  "blockedDates": [
+    {
+      "date": "2026-11-28",
+      "reason": "Property Deep Sanitization & Pool Maintenance"
+    },
+    {
+      "date": "2026-11-29",
+      "reason": "Property Deep Sanitization & Pool Maintenance"
+    }
+  ]
+}
