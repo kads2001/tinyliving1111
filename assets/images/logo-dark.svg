@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 148" fill="none">
-  <!-- House outline + L stem -->
-  <path d="M58 130 H12 V48 L55 10 L98 48 V110" stroke="#161615" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
-  <!-- Center t stem -->
-  <path d="M55 10 V88" stroke="#161615" stroke-width="3.2" stroke-linecap="square"/>
-  <!-- Text: iny / iving -->
-  <text x="64" y="88" fill="#161615" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.5">iny</text>
-  <text x="64" y="131" fill="#161615" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.5">iving</text>
-</svg>
