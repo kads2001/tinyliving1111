@@ -156,7 +156,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   if (bookingDrawerOverlay) {
-    bookingDrawerTriggers.forEach(trigger => trigger.addEventListener('click', openBookingDrawer));
+    bookingDrawerTriggers.forEach(trigger => {
+      if ((trigger.getAttribute('href') || '').startsWith('tel:')) return;
+      trigger.addEventListener('click', openBookingDrawer);
+    });
     closeBookingDrawerBtn?.addEventListener('click', closeBookingDrawer);
     bookingDrawerOverlay.addEventListener('click', (e) => {
       if (e.target === bookingDrawerOverlay) closeBookingDrawer();
@@ -165,6 +168,122 @@ document.addEventListener('DOMContentLoaded', () => {
       if (e.key === 'Escape' && bookingDrawerOverlay.classList.contains('active')) {
         closeBookingDrawer();
       }
+    });
+  }
+
+  // 6. Testimonials Swiper Slider
+  const testimonialsEl = document.getElementById('testimonialsSwiper');
+  if (testimonialsEl && typeof Swiper !== 'undefined') {
+    new Swiper(testimonialsEl, {
+      slidesPerView: 1,
+      spaceBetween: 20,
+      loop: true,
+      speed: 650,
+      grabCursor: true,
+      keyboard: {
+        enabled: true,
+      },
+      autoplay: {
+        delay: 5000,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true,
+      },
+      navigation: {
+        prevEl: '.testimonials-prev',
+        nextEl: '.testimonials-next',
+      },
+      pagination: {
+        el: '.testimonials-pagination',
+        clickable: true,
+      },
+      breakpoints: {
+        768: {
+          slidesPerView: 2,
+          spaceBetween: 24,
+        },
+        1024: {
+          slidesPerView: 3,
+          spaceBetween: 28,
+        },
+      },
+    });
+  }
+
+  // 7. Kinetic Button Text-Roll Hover Effect
+  const rollBtnSelector = [
+    '.btn-pill-primary',
+    '.btn-pill-outline',
+    '.btn-hero-pill',
+    '.nav-book-pill',
+    '.btn-luxury-primary',
+    '.btn-luxury-outline',
+    '.filter-tab-btn',
+    '.gallery-filter-btn',
+  ].join(', ');
+
+  document.querySelectorAll(rollBtnSelector).forEach(btn => {
+    if (btn.querySelector('.btn-roll') || btn.querySelector('svg')) return;
+    const onlyChild = btn.children.length === 1 && btn.firstElementChild.tagName === 'SPAN'
+      ? btn.firstElementChild
+      : null;
+    const target = onlyChild || (btn.children.length === 0 ? btn : null);
+    if (!target) return;
+
+    const label = target.textContent.trim();
+    if (!label) return;
+
+    const mask = document.createElement('span');
+    mask.className = 'btn-roll';
+
+    const inner = document.createElement('span');
+    inner.className = 'btn-roll-text';
+    inner.setAttribute('data-text', label);
+    inner.textContent = label;
+
+    mask.appendChild(inner);
+    target.textContent = '';
+    target.appendChild(mask);
+  });
+
+  // 8. Interactive Architecture Split Showcase (#explore)
+  const archShowcase = document.querySelector('[data-arch-showcase]');
+  if (archShowcase) {
+    const triggers = archShowcase.querySelectorAll('[data-arch-trigger]');
+    const slides = archShowcase.querySelectorAll('[data-arch-slide]');
+    const bars = archShowcase.querySelectorAll('[data-arch-bar]');
+    const currentEl = archShowcase.querySelector('[data-arch-current]');
+    const tagEl = archShowcase.querySelector('[data-arch-tag]');
+    const captionEl = archShowcase.querySelector('[data-arch-caption]');
+
+    const meta = [
+      { tag: '01 · ARCHITECTURE', caption: 'Hand-plastered walls, clay-tiled eaves & sweeping Sahyadri ridge views.' },
+      { tag: '02 · INTERIORS', caption: 'Cool lime-plastered walls, reclaimed teak bed & calm morning valley light.' },
+      { tag: '03 · LIVING PAVILION', caption: 'Arched glass doors opening straight onto sunlit banana groves and courtyards.' },
+      { tag: '04 · DINING', caption: 'Fresh home-cooked Maharashtrian meals served around your schedule.' },
+    ];
+
+    const activateSlide = (index) => {
+      triggers.forEach((btn, i) => {
+        const active = i === index;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      slides.forEach((slide, i) => slide.classList.toggle('is-active', i === index));
+      bars.forEach((bar, i) => bar.classList.toggle('is-active', i === index));
+      if (currentEl) currentEl.textContent = String(index + 1).padStart(2, '0');
+      if (tagEl && meta[index]) tagEl.textContent = meta[index].tag;
+      if (captionEl && meta[index]) captionEl.textContent = meta[index].caption;
+    };
+
+    triggers.forEach((btn, i) => {
+      btn.addEventListener('click', () => activateSlide(i));
+      btn.addEventListener('mouseenter', () => {
+        if (window.matchMedia('(hover: hover)').matches) activateSlide(i);
+      });
+    });
+
+    bars.forEach((bar, i) => {
+      bar.addEventListener('click', () => activateSlide(i));
     });
   }
 });

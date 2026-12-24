@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -15,6 +15,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="icon" type="image/svg+xml" href="assets/images/logo-dark.svg">
     <script async src="http://localhost:3000/tracker.js" data-site-id="kads_7367acbe0281"></script>
@@ -43,8 +44,8 @@
             </ul>
 
             <div class="nav-right-actions">
-                <a href="booking.html" class="nav-book-pill">
-                    <span>BOOK YOUR STAY</span>
+                <a href="tel:+919820000000" class="nav-book-pill" aria-label="Call +91 98200 00000">
+                    <span>+91 98200 00000</span>
                 </a>
                 <button type="button" class="nav-menu-btn" id="openMenuBtn" aria-label="Open mobile navigation menu">
                     <div class="burger-bars" aria-hidden="true">
@@ -58,23 +59,23 @@
     </header>
 
     <!-- 02 · HERO BANNER (Clean, High-Impact Editorial Composition) -->
-    <section class="hero-nature-banner" id="hero" aria-label="The Glass House Estate">
+    <section class="hero-nature-banner" id="hero" aria-label="The Tiny Living">
         <div class="hero-bg-container">
-            <img src="assets/images/pool_mountain_view.jpg" alt="Infinity pool overlooking the Sahyadri mountains at The Glass House Estate, Karjat" class="hero-bg-img" id="heroParallaxImg" fetchpriority="high">
+            <img src="assets/images/pool_mountain_view.jpg" alt="Mountain view at The Tiny Living estate, Karjat" class="hero-bg-img" id="heroParallaxImg" fetchpriority="high">
             <div class="hero-bg-overlay"></div>
         </div>
 
         <div class="villa-container" style="position: relative; z-index: 10;">
             <div class="hero-nature-center" data-aos="fade-up" data-aos-duration="900">
                 <span class="hero-tag-breadcrumb">Karjat, Maharashtra · 2.5 hrs from Mumbai</span>
-                <h1 class="hero-nature-title">The Glass House</h1>
-                <p class="hero-nature-subtitle">A private 4-bedroom mountain estate set on 12 secluded acres in the Sahyadri foothills.</p>
+                <h1 class="hero-nature-title">The Tiny Living</h1>
+                <p class="hero-nature-subtitle">A private mountain retreat set on 3 secluded acres in the Sahyadri foothills — reserved for one guest group at a time.</p>
                 <div class="hero-cta-row">
                     <a href="booking.html" class="btn-hero-pill">
                         <span>Reserve Your Stay</span>
                     </a>
                     <a href="#about" class="link-editorial on-dark">
-                        <span>Explore the Villa →</span>
+                        <span>Explore the Estate →</span>
                     </a>
                 </div>
             </div>
@@ -99,8 +100,8 @@
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 2L4 12h4l-3 7h14l-3-7h4L12 2z"/><path d="M12 19v3"/></svg>
                     </span>
                     <div class="estate-fact-text">
-                        <span class="estate-fact-value">12 Private Acres</span>
-                        <span class="estate-fact-label">Single-party exclusive hire</span>
+                        <span class="estate-fact-value">3 Private Acres</span>
+                        <span class="estate-fact-label">One group at a time</span>
                     </div>
                 </div>
                 <div class="estate-fact-item" data-aos="fade-up" data-aos-delay="120">
@@ -178,52 +179,58 @@
         </div>
     </section>
 
-    <!-- 05 · SECTION: THE ARCHITECTURE (Asymmetric 12-Column Grid) -->
-    <section class="section-explore-villa" id="explore" aria-label="Architectural Highlights">
+    <!-- 05 · SECTION: GALLERY (Visual Archive & Lightbox - All Unique Images, Zero Blank Space) -->
+    <section class="section-gallery" id="gallery" aria-label="Photo Gallery">
         <div class="villa-container">
             <div class="section-header-center" data-aos="fade-up">
-                <span class="section-eyebrow">THE ARCHITECTURE</span>
-                <h2 class="section-heading-serif">Designed in Harmony with the Landscape</h2>
-                <p class="section-paragraph-lead">
-                    Natural basalt stone, reclaimed teakwood beams, double-height glass walls, and wide open-air decks that dissolve the boundary between indoor luxury and wild mountain beauty.
-                </p>
+                <span class="section-eyebrow">VISUAL ARCHIVE</span>
+                <h2 class="section-heading-serif">Estate Photo Gallery</h2>
+                <p class="section-paragraph-lead">Click on any photograph to view in high-resolution full-screen mode.</p>
             </div>
 
-            <div class="explore-layout">
-                <!-- Tile 1: Infinity Pool (Span 8) -->
-                <div class="explore-tile tile-span-8">
-                    <img src="assets/images/pool_mountain_view.jpg" alt="40-ft private infinity pool and sundeck overlooking Sahyadris" loading="lazy">
-                    <div class="tile-caption-overlay" data-aos="fade-up" data-aos-delay="100">
-                        <h4>Private Infinity Swimming Pool</h4>
-                        <span>40-Ft Clean Mountain Water Pool with Sun Loungers</span>
-                    </div>
-                </div>
+            <!-- Filter Tabs -->
+            <div class="gallery-filter-tabs">
+                <button type="button" class="filter-tab-btn active" data-filter="all">ALL PHOTOS</button>
+                <button type="button" class="filter-tab-btn" data-filter="Exterior">EXTERIOR</button>
+                <button type="button" class="filter-tab-btn" data-filter="Interiors">INTERIORS</button>
+                <button type="button" class="filter-tab-btn" data-filter="Bedrooms">BEDROOMS</button>
+                <button type="button" class="filter-tab-btn" data-filter="Swimming Pool">SWIMMING POOL</button>
+                <button type="button" class="filter-tab-btn" data-filter="Nature and Views">NATURE &amp; VIEWS</button>
+            </div>
 
-                <!-- Tile 2: Master Bedroom (Span 4) -->
-                <div class="explore-tile tile-span-4">
-                    <img src="assets/images/cottage_bedroom.jpg" alt="Master suite with panoramic view" loading="lazy">
-                    <div class="tile-caption-overlay" data-aos="fade-up" data-aos-delay="150">
-                        <h4>Master Panorama Suite</h4>
-                        <span>Teak Beams &amp; Valley View</span>
-                    </div>
+            <!-- Tight 4×2 Zero-Gap Grid (All unique images, not repeated anywhere on home page) -->
+            <div class="gallery-masonry-grid" id="galleryGrid">
+                <div class="gallery-item" data-category="Swimming Pool" data-title="Twilight Infinity Pool">
+                    <img src="assets/images/cta_twilight_escape.jpg" alt="Twilight infinity pool and softly lit glass villa" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Twilight Infinity Pool</span></div>
                 </div>
-
-                <!-- Tile 3: Glass Living Lounge (Span 6) -->
-                <div class="explore-tile tile-span-6">
-                    <img src="assets/images/villa_living_room.jpg" alt="Double-height living pavilion" loading="lazy">
-                    <div class="tile-caption-overlay" data-aos="fade-up" data-aos-delay="200">
-                        <h4>Double-Height Living Pavilion</h4>
-                        <span>Floor-to-Ceiling Glass &amp; Mountain Vistas</span>
-                    </div>
+                <div class="gallery-item" data-category="Swimming Pool" data-title="Sunset Pool Deck">
+                    <img src="assets/images/pool_deck_sunset.jpg" alt="Sunset light over the private pool deck" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Sunset Pool Deck</span></div>
                 </div>
-
-                <!-- Tile 4: Dining Verandah (Span 6) -->
-                <div class="explore-tile tile-span-6">
-                    <img src="assets/images/home_cooked_meal.jpg" alt="Verandah dining experience" loading="lazy">
-                    <div class="tile-caption-overlay" data-aos="fade-up" data-aos-delay="250">
-                        <h4>Outdoor Dining Deck</h4>
-                        <span>Fresh Farm-to-Table Meals by Resident Chef</span>
-                    </div>
+                <div class="gallery-item" data-category="Bedrooms" data-title="Luxury Estate Suite">
+                    <img src="assets/images/luxury_bedroom_suite.jpg" alt="Warm sunlit bedroom suite interior" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Luxury Estate Suite</span></div>
+                </div>
+                <div class="gallery-item" data-category="Interiors" data-title="Open-Air River Stone Bath">
+                    <img src="assets/images/stone_bath.jpg" alt="Open-air river stone soaking bath" loading="lazy">
+                    <div class="gallery-item-overlay"><span>River Stone Bath</span></div>
+                </div>
+                <div class="gallery-item" data-category="Exterior" data-title="Villa Architecture at Dusk">
+                    <img src="assets/images/villa_dusk_exterior.jpg" alt="Villa architecture illuminated at dusk" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Villa at Dusk</span></div>
+                </div>
+                <div class="gallery-item" data-category="Nature and Views" data-title="Twilight Pergola Dining">
+                    <img src="assets/images/alfresco_dinner_terrace.jpg" alt="Candlelit alfresco dinner terrace outdoors" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Pergola Dining</span></div>
+                </div>
+                <div class="gallery-item" data-category="Nature and Views" data-title="Morning Yoga Lawn">
+                    <img src="assets/images/outdoor_yoga.jpg" alt="Morning outdoor yoga space surrounded by greenery" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Morning Yoga Lawn</span></div>
+                </div>
+                <div class="gallery-item" data-category="Nature and Views" data-title="Karjat Private Meadow">
+                    <img src="assets/images/karjat_meadow.jpg" alt="Open green meadow across the 3-acre Karjat estate" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Private Meadow</span></div>
                 </div>
             </div>
         </div>
@@ -276,6 +283,98 @@
         </div>
     </section>
 
+    <!-- 07 · SECTION: THE ARCHITECTURE (Interactive Editorial Split Showcase) -->
+    <section class="section-explore-villa arch-showcase-section" id="explore" aria-label="Architectural Highlights">
+        <div class="villa-container">
+            <div class="arch-showcase-grid" data-arch-showcase>
+                <!-- Left Column: Header + Interactive Chapter Index -->
+                <div class="arch-showcase-left" data-aos="fade-up">
+                    <span class="section-eyebrow">THE ARCHITECTURE</span>
+                    <h2 class="section-heading-serif">Designed in Harmony with the Landscape</h2>
+                    <p class="arch-showcase-lead">
+                        Earth-plastered walls, reclaimed teak beams, arched glass doors, and open verandahs that blur the line between shelter and wilderness.
+                    </p>
+
+                    <div class="arch-chapter-list" role="tablist" aria-label="Estate Spaces">
+                        <button type="button" class="arch-chapter-item is-active" role="tab" aria-selected="true" data-arch-trigger="0">
+                            <span class="arch-chapter-num">01</span>
+                            <span class="arch-chapter-body">
+                                <span class="arch-chapter-title">The Earth-and-Timber Cottage</span>
+                                <span class="arch-chapter-desc">Hand-plastered walls, clay-tiled eaves, and sweeping Sahyadri ridge views framed by wild meadow grass.</span>
+                            </span>
+                            <span class="arch-chapter-arrow" aria-hidden="true">→</span>
+                        </button>
+
+                        <button type="button" class="arch-chapter-item" role="tab" aria-selected="false" data-arch-trigger="1">
+                            <span class="arch-chapter-num">02</span>
+                            <span class="arch-chapter-body">
+                                <span class="arch-chapter-title">The Master Panorama Suite</span>
+                                <span class="arch-chapter-desc">Cool lime-plastered walls, natural teak headboard, woven pendant lighting, and calm valley light.</span>
+                            </span>
+                            <span class="arch-chapter-arrow" aria-hidden="true">→</span>
+                        </button>
+
+                        <button type="button" class="arch-chapter-item" role="tab" aria-selected="false" data-arch-trigger="2">
+                            <span class="arch-chapter-num">03</span>
+                            <span class="arch-chapter-body">
+                                <span class="arch-chapter-title">The Verandah Living Pavilion</span>
+                                <span class="arch-chapter-desc">Arched iron-and-glass doors opening directly into banana groves and sunlit garden courtyards.</span>
+                            </span>
+                            <span class="arch-chapter-arrow" aria-hidden="true">→</span>
+                        </button>
+
+                        <button type="button" class="arch-chapter-item" role="tab" aria-selected="false" data-arch-trigger="3">
+                            <span class="arch-chapter-num">04</span>
+                            <span class="arch-chapter-body">
+                                <span class="arch-chapter-title">Farm-to-Table Home Dining</span>
+                                <span class="arch-chapter-desc">Slow-cooked Maharashtrian thalis, seasonal vegetables, and warm rotis served fresh around your schedule.</span>
+                            </span>
+                            <span class="arch-chapter-arrow" aria-hidden="true">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column: Sticky Editorial Visual Stage -->
+                <div class="arch-showcase-right" data-aos="fade-up" data-aos-delay="120">
+                    <div class="arch-stage-frame">
+                        <div class="arch-stage-counter" aria-live="polite">
+                            <span data-arch-current>01</span>
+                            <span class="arch-counter-sep">/</span>
+                            <span>04</span>
+                        </div>
+
+                        <div class="arch-stage-slides">
+                            <figure class="arch-stage-slide is-active" data-arch-slide="0">
+                                <img src="assets/images/pool_mountain_view.jpg" alt="Earth-and-timber cottage framed by the Sahyadri mountains" loading="lazy">
+                            </figure>
+                            <figure class="arch-stage-slide" data-arch-slide="1">
+                                <img src="assets/images/cottage_bedroom.jpg" alt="Master suite with lime-plastered walls and teak bed" loading="lazy">
+                            </figure>
+                            <figure class="arch-stage-slide" data-arch-slide="2">
+                                <img src="assets/images/villa_living_room.jpg" alt="Verandah living pavilion with arched glass doors" loading="lazy">
+                            </figure>
+                            <figure class="arch-stage-slide" data-arch-slide="3">
+                                <img src="assets/images/home_cooked_meal.jpg" alt="Fresh home-cooked Maharashtrian meal on terracotta plates" loading="lazy">
+                            </figure>
+                        </div>
+
+                        <div class="arch-stage-caption">
+                            <span class="arch-stage-tag" data-arch-tag>01 · ARCHITECTURE</span>
+                            <p class="arch-stage-caption-text" data-arch-caption>Hand-plastered walls, clay-tiled eaves &amp; sweeping Sahyadri ridge views.</p>
+                        </div>
+                    </div>
+
+                    <div class="arch-stage-progress" aria-hidden="true">
+                        <span class="arch-progress-bar is-active" data-arch-bar="0"></span>
+                        <span class="arch-progress-bar" data-arch-bar="1"></span>
+                        <span class="arch-progress-bar" data-arch-bar="2"></span>
+                        <span class="arch-progress-bar" data-arch-bar="3"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- 07 · SECTION: CINEMATIC PARALLAX BREAK -->
     <section class="section-parallax-break" data-parallax-section aria-label="Karjat Mountain Sanctuary">
         <div class="parallax-media">
@@ -286,7 +385,7 @@
             <span class="hero-tag-breadcrumb">Karjat · Western Ghats · 420m Elevation</span>
             <h2 class="parallax-title">Where the Clouds Meet the Courtyard</h2>
             <p class="parallax-subtitle">
-                Twelve secluded acres of monsoon mist, valley birdsong, and uninterrupted ridge views — reserved for one party at a time.
+                Three secluded acres of monsoon mist, valley birdsong, and uninterrupted ridge views — reserved for one guest group at a time.
             </p>
             <div class="parallax-actions">
                 <a href="about.html" class="btn-pill-primary on-dark">OUR STORY &amp; HOSTS</a>
@@ -358,63 +457,6 @@
         </div>
     </section>
 
-    <!-- 09 · SECTION: GALLERY (Visual Archive & Lightbox) -->
-    <section class="section-gallery" id="gallery" aria-label="Photo Gallery">
-        <div class="villa-container">
-            <div class="section-header-center" data-aos="fade-up">
-                <span class="section-eyebrow">VISUAL ARCHIVE</span>
-                <h2 class="section-heading-serif">Estate Photo Gallery</h2>
-                <p class="section-paragraph-lead">Click on any photograph to view in high-resolution full-screen mode.</p>
-            </div>
-
-            <!-- Filter Tabs -->
-            <div class="gallery-filter-tabs">
-                <button type="button" class="filter-tab-btn active" data-filter="all">ALL PHOTOS</button>
-                <button type="button" class="filter-tab-btn" data-filter="Exterior">EXTERIOR</button>
-                <button type="button" class="filter-tab-btn" data-filter="Interiors">INTERIORS</button>
-                <button type="button" class="filter-tab-btn" data-filter="Bedrooms">BEDROOMS</button>
-                <button type="button" class="filter-tab-btn" data-filter="Swimming Pool">SWIMMING POOL</button>
-                <button type="button" class="filter-tab-btn" data-filter="Nature and Views">NATURE &amp; VIEWS</button>
-            </div>
-
-            <!-- Masonry Grid -->
-            <div class="gallery-masonry-grid" id="galleryGrid">
-                <div class="gallery-item span-2-wide" data-category="Swimming Pool" data-title="Infinity Pool Overlooking Sahyadris">
-                    <img src="assets/images/pool_mountain_view.jpg" alt="Infinity Pool Overlooking Sahyadris" loading="lazy">
-                    <div class="gallery-item-overlay"><span>40-Ft Infinity Pool</span></div>
-                </div>
-                <div class="gallery-item" data-category="Interiors" data-title="Double-Height Glass Living Lounge">
-                    <img src="assets/images/villa_living_room.jpg" alt="Double-Height Glass Living Lounge" loading="lazy">
-                    <div class="gallery-item-overlay"><span>Living Lounge</span></div>
-                </div>
-                <div class="gallery-item" data-category="Exterior" data-title="Villa Architecture &amp; Trellis">
-                    <img src="assets/images/villa_dusk_exterior.jpg" alt="Villa Architecture & Trellis" loading="lazy">
-                    <div class="gallery-item-overlay"><span>Estate Architecture</span></div>
-                </div>
-                <div class="gallery-item" data-category="Bedrooms" data-title="Sahyadri Panorama Master Bedroom">
-                    <img src="assets/images/cottage_bedroom.jpg" alt="Sahyadri Panorama Master Bedroom" loading="lazy">
-                    <div class="gallery-item-overlay"><span>Master Bedroom</span></div>
-                </div>
-                <div class="gallery-item span-2-wide" data-category="Nature and Views" data-title="Twilight Pergola Dining">
-                    <img src="assets/images/alfresco_dinner_terrace.jpg" alt="Twilight Pergola Dining" loading="lazy">
-                    <div class="gallery-item-overlay"><span>Twilight Pergola Dining</span></div>
-                </div>
-                <div class="gallery-item" data-category="Nature and Views" data-title="Volcanic Stone Escarpment">
-                    <img src="assets/images/canyon_hero.jpg" alt="Volcanic Stone Escarpment" loading="lazy">
-                    <div class="gallery-item-overlay"><span>Karjat Cliffs</span></div>
-                </div>
-                <div class="gallery-item" data-category="Interiors" data-title="Open-Air River Stone Bath">
-                    <img src="assets/images/stone_bath.jpg" alt="Open-Air River Stone Bath" loading="lazy">
-                    <div class="gallery-item-overlay"><span>Stone Bath</span></div>
-                </div>
-                <div class="gallery-item" data-category="Nature and Views" data-title="Freshwater Stream &amp; Banana Grove">
-                    <img src="assets/images/banana_circle.jpg" alt="Freshwater Stream & Banana Grove" loading="lazy">
-                    <div class="gallery-item-overlay"><span>Stream Walk</span></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- 10 · SECTION: GUEST REFLECTIONS (Testimonials) -->
     <section class="section-testimonials" aria-label="Guest Testimonials">
         <div class="villa-container">
@@ -424,36 +466,81 @@
                 <p class="section-paragraph-lead">Private memories from families, couples, and small group retreats.</p>
             </div>
 
-            <div class="testimonials-grid">
-                <article class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
-                    <p class="testimonial-quote">
-                        "The Glass House is by far the most exquisite private villa in Karjat. The infinity pool looking straight into the misty escarpments, combined with the resident chef's Maharashtrian thali, made our anniversary unforgettable."
-                    </p>
-                    <div class="testimonial-author">
-                        <span class="author-name">Rajiv &amp; Ananya Singhania</span>
-                        <span class="author-city">South Mumbai · Stayed Oct 2026</span>
-                    </div>
-                </article>
+            <div class="testimonials-slider-wrap" data-aos="fade-up">
+                <div class="swiper testimonials-swiper" id="testimonialsSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <article class="testimonial-card">
+                                <p class="testimonial-quote">
+                                    "The Glass House is by far the most exquisite private villa in Karjat. The infinity pool looking straight into the misty escarpments, combined with the resident chef's Maharashtrian thali, made our anniversary unforgettable."
+                                </p>
+                                <div class="testimonial-author">
+                                    <span class="author-name">Rajiv &amp; Ananya Singhania</span>
+                                    <span class="author-city">South Mumbai · Stayed Oct 2026</span>
+                                </div>
+                            </article>
+                        </div>
 
-                <article class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
-                    <p class="testimonial-quote">
-                        "Just a 3-hour smooth drive from Pune. Having the entire 12-acre property to ourselves meant our children could explore the stream freely while we enjoyed morning coffee on the verandah. Truly exceptional privacy."
-                    </p>
-                    <div class="testimonial-author">
-                        <span class="author-name">Dr. Sameer Kulkarni &amp; Family</span>
-                        <span class="author-city">Kothrud, Pune · Stayed Sep 2026</span>
-                    </div>
-                </article>
+                        <div class="swiper-slide">
+                            <article class="testimonial-card">
+                                <p class="testimonial-quote">
+                                    "Just a 3-hour smooth drive from Pune. Having the entire property to ourselves meant our children could explore freely while we enjoyed morning coffee on the verandah. Truly exceptional privacy."
+                                </p>
+                                <div class="testimonial-author">
+                                    <span class="author-name">Dr. Sameer Kulkarni &amp; Family</span>
+                                    <span class="author-city">Kothrud, Pune · Stayed Sep 2026</span>
+                                </div>
+                            </article>
+                        </div>
 
-                <article class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
-                    <p class="testimonial-quote">
-                        "The monsoon view from the double-height living room is surreal—clouds literally drift right past the glass doors. The evening campfire with stargazing was the highlight of our weekend getaway."
-                    </p>
-                    <div class="testimonial-author">
-                        <span class="author-name">Pooja Mehta &amp; Friends</span>
-                        <span class="author-city">Bandra, Mumbai · Stayed Aug 2026</span>
+                        <div class="swiper-slide">
+                            <article class="testimonial-card">
+                                <p class="testimonial-quote">
+                                    "The monsoon view from the double-height living room is surreal—clouds literally drift right past the glass doors. The evening campfire with stargazing was the highlight of our weekend getaway."
+                                </p>
+                                <div class="testimonial-author">
+                                    <span class="author-name">Pooja Mehta &amp; Friends</span>
+                                    <span class="author-city">Bandra, Mumbai · Stayed Aug 2026</span>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Duplicate a .swiper-slide block below to add more guest feedback -->
+                        <div class="swiper-slide">
+                            <article class="testimonial-card">
+                                <p class="testimonial-quote">
+                                    "Rarely do you find a stay that feels both deeply peaceful and genuinely private. Waking up to birdsong, zero crowds, and home-cooked food made us feel completely reset by Sunday."
+                                </p>
+                                <div class="testimonial-author">
+                                    <span class="author-name">Neha &amp; Rohan Deshmukh</span>
+                                    <span class="author-city">Powai, Mumbai · Stayed Nov 2026</span>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <article class="testimonial-card">
+                                <p class="testimonial-quote">
+                                    "We booked the entire estate for our parents' milestone celebration. The open lawns, warm hosts, and thoughtful hospitality made every generation feel comfortable and unhurried."
+                                </p>
+                                <div class="testimonial-author">
+                                    <span class="author-name">Vikram Joshi &amp; Family</span>
+                                    <span class="author-city">Baner, Pune · Stayed Dec 2026</span>
+                                </div>
+                            </article>
+                        </div>
                     </div>
-                </article>
+                </div>
+
+                <div class="testimonials-slider-controls">
+                    <button type="button" class="testimonials-nav-btn testimonials-prev" aria-label="Previous testimonial">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><path d="M15 18l-6-6 6-6"/></svg>
+                    </button>
+                    <div class="testimonials-pagination"></div>
+                    <button type="button" class="testimonials-nav-btn testimonials-next" aria-label="Next testimonial">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><path d="M9 18l6-6-6-6"/></svg>
+                    </button>
+                </div>
             </div>
         </div>
     </section>
@@ -800,6 +887,7 @@
     </div>
 
     <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
     <script src="assets/js/main.js" defer></script>
     <script src="assets/js/gallery.js" defer></script>
     <script src="assets/js/booking-form.js" defer></script>

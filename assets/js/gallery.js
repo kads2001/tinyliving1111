@@ -23,6 +23,8 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.classList.add('active');
 
       const filter = (btn.getAttribute('data-filter') || 'all').toLowerCase().trim();
+      const galleryGrid = document.getElementById('galleryGrid');
+      if (galleryGrid) galleryGrid.classList.toggle('is-filtered', filter !== 'all');
 
       visibleItems = [];
       galleryItems.forEach(item => {
