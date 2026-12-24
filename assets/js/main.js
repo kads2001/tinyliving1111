@@ -41,16 +41,15 @@ document.addEventListener('DOMContentLoaded', () => {
       siteNavbar.classList.toggle('scrolled', scrolled > 60);
     }
 
-    if (heroContent && scrolled < window.innerHeight) {
-      const fade = Math.max(0, 1 - scrolled / (window.innerHeight * 0.65));
-      heroContent.style.opacity = fade.toFixed(3);
-      heroContent.style.transform = `translate3d(0, ${scrolled * 0.14}px, 0)`;
+    const topBtn = document.querySelector('.floating-top-btn');
+    if (topBtn) {
+      topBtn.classList.toggle('is-visible', scrolled > 420);
     }
 
     updateParallax();
   };
 
-  updateParallax();
+  handleScroll();
 
   window.addEventListener('scroll', () => {
     if (!isTicking) {
@@ -285,6 +284,33 @@ document.addEventListener('DOMContentLoaded', () => {
     bars.forEach((bar, i) => {
       bar.addEventListener('click', () => activateSlide(i));
     });
+  }
+
+  // 9. Dark Amenities Cursor Spotlight Tracking
+  document.querySelectorAll('.section-amenities .amenity-card').forEach(card => {
+    card.addEventListener('pointermove', (e) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+      card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+    });
+  });
+
+  // 10. Staggered Scroll-Reveal for Gallery Items
+  const galleryCards = document.querySelectorAll('#galleryGrid .gallery-item');
+  if (galleryCards.length > 0 && 'IntersectionObserver' in window && !prefersReducedMotion) {
+    galleryCards.forEach((card, i) => {
+      card.setAttribute('data-aos', 'fade-up');
+      card.style.transitionDelay = `${(i % 4) * 70}ms`;
+    });
+    const galObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view', 'aos-animate');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    galleryCards.forEach(card => galObserver.observe(card));
   }
 });
 

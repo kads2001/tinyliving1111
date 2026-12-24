@@ -60,7 +60,7 @@
   /* Layout Standards */
   --container-max-width: 1600px;
   --gutter: clamp(20px, 4vw, 56px);
-  --section-v: clamp(44px, 5vw, 68px);
+  --section-v: clamp(76px, 8vw, 120px);
 
   /* Sharp Architectural Zero-Radius Language */
   --radius-sm: 0px;
@@ -69,11 +69,11 @@
   --radius-dock: 0px;
   --radius-pill: 0px;
 
-  /* Motion */
-  --ease: cubic-bezier(0.16, 1, 0.3, 1);
-  --transition-fast: 0.22s var(--ease);
-  --transition-normal: 0.4s var(--ease);
-  --transition-slow: 0.8s var(--ease);
+  /* Unified Smooth Motion System */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.28s var(--ease);
+  --transition-normal: 0.5s var(--ease);
+  --transition-slow: 0.85s var(--ease);
 }
 
 /* ==========================================================================
@@ -1207,7 +1207,7 @@ ul {
    ARCHITECTURE INTERACTIVE SPLIT SHOWCASE (#explore)
    ========================================================================== */
 .arch-showcase-section {
-  padding: clamp(64px, 7vw, 104px) 0;
+  padding: var(--section-v) 0;
   background-color: var(--color-offwhite);
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -1216,7 +1216,7 @@ ul {
   display: grid;
   grid-template-columns: 0.92fr 1.08fr;
   gap: clamp(36px, 5vw, 72px);
-  align-items: center;
+  align-items: start;
 }
 
 .arch-showcase-left {
@@ -1245,13 +1245,13 @@ ul {
   border: none;
   border-bottom: 1px solid var(--border-light);
   border-left: 2px solid transparent;
-  padding: 22px 18px 22px 16px;
+  padding: 20px 18px 20px 20px;
   display: grid;
   grid-template-columns: 36px 1fr 20px;
   gap: 14px;
   align-items: start;
   cursor: pointer;
-  transition: background-color var(--transition-fast), border-color var(--transition-fast), padding-left var(--transition-fast);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
 }
 
 .arch-chapter-item:hover {
@@ -1261,7 +1261,6 @@ ul {
 .arch-chapter-item.is-active {
   background-color: var(--color-white);
   border-left-color: var(--color-forest-dark);
-  padding-left: 22px;
 }
 
 .arch-chapter-num {
@@ -1299,20 +1298,17 @@ ul {
 }
 
 .arch-chapter-desc {
-  font-size: 0.88rem;
-  line-height: 1.6;
+  font-size: 0.86rem;
+  line-height: 1.55;
   color: var(--text-muted);
-  max-height: 0;
-  opacity: 0;
-  overflow: hidden;
-  margin-top: 0;
-  transition: max-height 0.4s var(--ease), opacity 0.35s var(--ease), margin-top 0.35s var(--ease);
+  margin-top: 6px;
+  opacity: 0.62;
+  transition: opacity var(--transition-fast), color var(--transition-fast);
 }
 
+.arch-chapter-item:hover .arch-chapter-desc,
 .arch-chapter-item.is-active .arch-chapter-desc {
-  max-height: 120px;
   opacity: 1;
-  margin-top: 8px;
 }
 
 .arch-chapter-arrow {
@@ -1885,7 +1881,7 @@ ul {
    ========================================================================== */
 .section-parallax-break {
   position: relative;
-  min-height: clamp(420px, 68vh, 640px);
+  min-height: clamp(560px, 85vh, 840px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1904,9 +1900,9 @@ ul {
 
 .parallax-bg-img {
   position: absolute;
-  inset: -14% 0;
+  inset: -16% 0;
   width: 100%;
-  height: 128%;
+  height: 132%;
   object-fit: cover;
   object-position: center;
   transform: translate3d(0, 0, 0);
@@ -1963,6 +1959,171 @@ ul {
   .parallax-bg-img {
     transform: none !important;
     will-change: auto;
+  }
+}
+
+/* ==========================================================================
+   EDITORIAL RITUALS SECTION (#experiences on Home Page)
+   ========================================================================== */
+.rituals-section {
+  background-color: var(--color-white);
+  padding: var(--section-v) 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.rituals-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 44px;
+}
+
+.rituals-header-copy {
+  max-width: 580px;
+}
+
+.rituals-lead {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.rituals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ritual-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  aspect-ratio: 3 / 4;
+  min-height: 440px;
+  overflow: hidden;
+  background-color: var(--color-forest-dark);
+  border: 1px solid var(--border-light);
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.ritual-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.85s var(--ease);
+}
+
+.ritual-card:hover img {
+  transform: scale(1.06);
+}
+
+.ritual-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(22, 22, 21, 0.9) 0%,
+    rgba(22, 22, 21, 0.45) 42%,
+    rgba(22, 22, 21, 0.12) 100%
+  );
+  z-index: 1;
+  transition: background var(--transition-fast);
+}
+
+.ritual-badge {
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  z-index: 2;
+  padding: 7px 14px;
+  background-color: rgba(22, 22, 21, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(8px);
+  font-family: var(--font-main);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+
+.ritual-content {
+  position: relative;
+  z-index: 2;
+  padding: 28px 26px;
+  transform: translateY(8px);
+  transition: transform 0.4s var(--ease);
+}
+
+.ritual-card:hover .ritual-content {
+  transform: translateY(0);
+}
+
+.ritual-category {
+  display: block;
+  font-family: var(--font-main);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.74);
+  margin-bottom: 8px;
+}
+
+.ritual-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 1.8vw, 1.6rem);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--color-white);
+  margin-bottom: 10px;
+}
+
+.ritual-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.84);
+  margin-bottom: 16px;
+}
+
+.ritual-cta {
+  display: inline-block;
+  font-family: var(--font-main);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-white);
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+  opacity: 0.78;
+  transition: opacity var(--transition-fast), border-color var(--transition-fast);
+}
+
+.ritual-card:hover .ritual-cta {
+  opacity: 1;
+  border-color: var(--color-white);
+}
+
+@media (max-width: 992px) {
+  .rituals-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .ritual-card {
+    aspect-ratio: 4 / 3;
+    min-height: 320px;
+  }
+  .ritual-content {
+    transform: none;
   }
 }
 
@@ -2670,6 +2831,61 @@ ul {
   border-bottom: 1px solid var(--border-subtle);
 }
 
+.testimonials-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 44px;
+}
+
+.testimonials-header-lead {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.testimonials-rating-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  background-color: var(--color-white);
+  border: 1px solid var(--border-light);
+}
+
+.rating-score {
+  font-family: var(--font-serif);
+  font-size: 1.9rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-forest-dark);
+}
+
+.rating-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rating-stars {
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  color: var(--color-forest-dark);
+  line-height: 1;
+}
+
+.rating-label {
+  font-family: var(--font-main);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-light);
+}
+
 .testimonials-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -2682,7 +2898,7 @@ ul {
 
 .testimonials-swiper {
   overflow: hidden;
-  padding: 4px 0 8px;
+  padding: 6px 0 10px;
 }
 
 .testimonials-swiper .swiper-wrapper {
@@ -2755,28 +2971,80 @@ ul {
 .testimonial-card {
   background-color: var(--color-white);
   border: 1px solid var(--border-light);
+  border-top: 2px solid var(--border-light);
   border-radius: var(--radius-card);
-  padding: 44px 36px;
+  padding: 34px 32px 30px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 24px;
+  gap: 28px;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), border-top-color var(--transition-fast);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-medium);
+  border-top-color: var(--color-forest-dark);
+}
+
+.testimonial-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.testimonial-stars {
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  color: var(--color-forest-dark);
+  line-height: 1;
+}
+
+.testimonial-mark {
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  line-height: 0.6;
+  color: var(--border-medium);
+  user-select: none;
 }
 
 .testimonial-quote {
-  font-family: var(--font-serif);
-  font-size: 1.25rem;
-  line-height: 1.65;
-  font-style: italic;
-  color: var(--color-forest-dark);
+  font-family: var(--font-main);
+  font-size: 0.98rem;
+  line-height: 1.78;
+  font-style: normal;
+  color: var(--text-main);
 }
 
 .testimonial-author {
   display: flex;
+  align-items: center;
+  gap: 14px;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 20px;
+}
+
+.author-initials {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-surface-light);
+  border: 1px solid var(--border-light);
+  font-family: var(--font-main);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-forest-dark);
+}
+
+.author-meta {
+  display: flex;
   flex-direction: column;
-  gap: 4px;
-  border-top: 1px solid var(--border-light);
-  padding-top: 16px;
+  gap: 3px;
 }
 
 .author-name {
@@ -2796,6 +3064,120 @@ ul {
 /* ==========================================================================
    18 · SECTION 12: FAQ (Accordion Component)
    ========================================================================== */
+/* ==========================================================================
+   FAQ SPLIT LAYOUT (Left Image + Right Single-Column Accordion)
+   ========================================================================== */
+.faq-split-layout {
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: clamp(36px, 5vw, 72px);
+  align-items: stretch;
+}
+
+.faq-split-visual {
+  position: relative;
+}
+
+.faq-image-frame {
+  position: relative;
+  height: 100%;
+  min-height: 480px;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  background-color: var(--color-forest-dark);
+}
+
+.faq-image-frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--transition-slow);
+}
+
+.faq-image-frame:hover img {
+  transform: scale(1.04);
+}
+
+.faq-image-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(22, 22, 21, 0.86) 0%, rgba(22, 22, 21, 0.25) 45%, transparent 100%);
+  z-index: 1;
+}
+
+.faq-image-note {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  padding: 28px;
+  color: var(--color-white);
+}
+
+.faq-note-eyebrow {
+  display: block;
+  font-family: var(--font-main);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 6px;
+}
+
+.faq-note-text {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--color-white);
+  margin: 0 0 14px;
+  max-width: 340px;
+}
+
+.faq-split-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.faq-split-header {
+  margin-bottom: 32px;
+}
+
+.faq-split-lead {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.faq-accordion-single {
+  column-count: 1 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-accordion-single .faq-card {
+  margin-bottom: 0;
+}
+
+@media (max-width: 992px) {
+  .faq-split-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .faq-image-frame {
+    min-height: 320px;
+    aspect-ratio: 4 / 3;
+  }
+}
+
 .section-faq {
   padding: var(--section-v) 0;
   background-color: var(--color-white);
@@ -2940,7 +3322,7 @@ ul {
   background-color: #141211;
   color: var(--color-white);
   border-top: 1px solid rgba(200, 155, 98, 0.22);
-  padding: clamp(48px, 5vw, 64px) 0 68px;
+  padding: clamp(88px, 8vw, 128px) 0 clamp(64px, 6vw, 96px);
   position: relative;
   z-index: 10;
 }
@@ -2949,7 +3331,7 @@ ul {
   display: grid;
   grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
   gap: 56px;
-  margin-bottom: 64px;
+  margin-bottom: 96px;
 }
 
 .footer-brand-name {
@@ -3034,7 +3416,7 @@ ul {
 
 .footer-bottom-bar {
   border-top: 1px solid rgba(255, 255, 255, 0.1);
-  padding-top: 28px;
+  padding-top: 36px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -3129,7 +3511,7 @@ body > .floating-whatsapp-trigger {
 .btn-roll-text {
   position: relative;
   display: inline-block;
-  transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.42s var(--ease);
   will-change: transform;
 }
 
@@ -3575,5 +3957,123 @@ body > .floating-whatsapp-trigger {
   .floating-actions-stack {
     bottom: 16px;
     right: 16px;
+  }
+}
+
+/* ==========================================================================
+   HOME PAGE MOTION & INTERACTION SUITE
+   ========================================================================== */
+
+/* 1. Hero Entrance: Gentle Ken Burns Settle + Staggered Copy Rise */
+@keyframes heroImageSettle {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes heroTextRise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-nature-center > * {
+  opacity: 0;
+  animation: heroTextRise 0.85s var(--ease) forwards;
+}
+
+.hero-nature-center > *:nth-child(1) { animation-delay: 0.1s; }
+.hero-nature-center > *:nth-child(2) { animation-delay: 0.22s; }
+.hero-nature-center > *:nth-child(3) { animation-delay: 0.34s; }
+.hero-nature-center > *:nth-child(4) { animation-delay: 0.46s; }
+
+/* 2. Gallery Exhibition Focus: Instant Smooth Dim on Hover */
+.gallery-masonry-grid .gallery-item {
+  transition: opacity 0.4s var(--ease), transform 0.65s var(--ease), border-color 0.35s var(--ease);
+}
+
+.gallery-masonry-grid .gallery-item.in-view {
+  transition-delay: 0ms !important;
+}
+
+@media (hover: hover) {
+  .gallery-masonry-grid:hover .gallery-item:not(:hover) {
+    opacity: 0.62;
+  }
+  .gallery-masonry-grid .gallery-item:hover {
+    border-color: var(--color-forest-dark);
+    z-index: 2;
+  }
+}
+
+/* 3. Amenities Cursor Spotlight Glow */
+.section-amenities .amenity-card {
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.3s var(--ease), transform 0.35s var(--ease), background-color 0.3s var(--ease);
+}
+
+.section-amenities .amenity-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    320px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(255, 255, 255, 0.11),
+    transparent 65%
+  );
+  transition: opacity 0.35s var(--ease);
+}
+
+.section-amenities .amenity-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+.section-amenities .amenity-card:hover::before {
+  opacity: 1;
+}
+
+.section-amenities .amenity-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* 4. Smooth Scroll-to-Top Reveal */
+.floating-top-btn {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+}
+
+.floating-top-btn.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+/* 5. Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  .hero-nature-banner .hero-bg-container,
+  .hero-nature-banner .hero-bg-img,
+  .hero-nature-center > * {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .gallery-masonry-grid .gallery-item,
+  .section-amenities .amenity-card,
+  .floating-top-btn {
+    transition: none !important;
   }
 }
