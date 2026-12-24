@@ -382,36 +382,41 @@ ul {
 
 .nav-brand-logo-badge {
   width: auto;
-  height: 50px;
+  height: 62px;
   border: none;
   display: flex;
   align-items: center;
   justify-content: center;
   background: transparent;
   flex-shrink: 0;
+  overflow: visible;
 }
 
 .nav-brand-logo-badge svg {
-  width: 44px;
-  height: 44px;
+  width: 48px;
+  height: 48px;
   stroke: var(--color-white);
   fill: none;
 }
 
 .nav-brand-logo-badge img {
   width: auto;
-  height: 50px;
+  height: 62px;
   object-fit: contain;
   display: block;
+  transform: scale(1.2);
+  transform-origin: center;
+  filter: brightness(1.25) contrast(1.15) drop-shadow(0 0 0.45px rgba(255, 255, 255, 0.9));
 }
 
 .villa-footer-main .nav-brand-logo-badge {
   width: auto;
-  height: 68px;
+  height: 86px;
 }
 
 .villa-footer-main .nav-brand-logo-badge img {
-  height: 68px;
+  height: 86px;
+  transform: scale(1.16);
 }
 
 .nav-brand-text {
