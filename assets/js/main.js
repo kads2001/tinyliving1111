@@ -4,6 +4,45 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  // 0. Architectural Logo-Draw Preloader (Injected globally across all pages)
+  const loader = document.createElement('div');
+  loader.className = 'site-loader';
+  loader.setAttribute('aria-hidden', 'true');
+  loader.innerHTML = `
+    <svg class="site-loader-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 148" fill="none">
+      <path class="loader-house" pathLength="100" d="M58 130 H12 V48 L55 10 L98 48 V110" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+      <path class="loader-stem" pathLength="100" d="M55 10 V88" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="square"/>
+      <text class="loader-word loader-word-1" x="64" y="88" fill="#FFFFFF" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.5">iny</text>
+      <text class="loader-word loader-word-2" x="64" y="131" fill="#FFFFFF" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.5">iving</text>
+    </svg>
+    <span class="site-loader-sub">Karjat · Western Ghats</span>
+    <div class="site-loader-track"><span class="site-loader-bar"></span></div>
+  `;
+  document.body.prepend(loader);
+
+  let loaderDismissed = false;
+  const startTime = performance.now();
+  const minDisplayMs = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 100 : 3050;
+
+  const dismissLoader = () => {
+    if (loaderDismissed) return;
+    const elapsed = performance.now() - startTime;
+    const remaining = Math.max(0, minDisplayMs - elapsed);
+    setTimeout(() => {
+      if (loaderDismissed) return;
+      loaderDismissed = true;
+      loader.classList.add('is-done');
+      setTimeout(() => loader.remove(), 1150);
+    }, remaining);
+  };
+
+  if (document.readyState === 'complete') {
+    dismissLoader();
+  } else {
+    window.addEventListener('load', dismissLoader, { once: true });
+    setTimeout(dismissLoader, 4200);
+  }
+
   // 1. Sticky Navbar & Scroll Progress Bar
   const siteNavbar = document.getElementById('villaNavbar');
   const heroContent = document.querySelector('.hero-nature-center');

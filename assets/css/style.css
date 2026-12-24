@@ -1744,6 +1744,39 @@ ul {
   }
 }
 
+/* Accommodation Page Helper Styles */
+.acc-suite-desc {
+  font-size: 0.96rem;
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin: 0;
+}
+
+.acc-suite-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.acc-care-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 1100px) {
+  .acc-care-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .acc-care-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ==========================================================================
    11 · SECTION 05: ACCOMMODATIONS (Suite Showcase)
    ========================================================================== */
@@ -3957,6 +3990,138 @@ body > .floating-whatsapp-trigger {
   .floating-actions-stack {
     bottom: 16px;
     right: 16px;
+  }
+}
+
+/* ==========================================================================
+   GLOBAL SITE PRELOADER (Minimal Architectural Curtain)
+   ========================================================================== */
+.site-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: var(--color-forest-dark);
+  color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  opacity: 1;
+  visibility: visible;
+  transform: translate3d(0, 0, 0);
+  transition: opacity 0.85s var(--ease), transform 1.05s var(--ease), visibility 0.85s var(--ease);
+}
+
+.site-loader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate3d(0, -100%, 0);
+  pointer-events: none;
+}
+
+.site-loader-svg {
+  width: 96px;
+  height: auto;
+  overflow: visible;
+}
+
+.site-loader-svg .loader-house {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: drawLogoStroke 1.85s var(--ease) 0.1s forwards;
+}
+
+.site-loader-svg .loader-stem {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: drawLogoStroke 1.05s var(--ease) 0.9s forwards;
+}
+
+.site-loader-svg .loader-word {
+  opacity: 0;
+  transform: translate3d(-6px, 0, 0);
+}
+
+.site-loader-svg .loader-word-1 {
+  animation: revealLogoWord 0.85s var(--ease) 1.55s forwards;
+}
+
+.site-loader-svg .loader-word-2 {
+  animation: revealLogoWord 0.85s var(--ease) 1.9s forwards;
+}
+
+.site-loader-sub {
+  font-family: var(--font-main);
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.58);
+  opacity: 0;
+  transform: translate3d(0, 8px, 0);
+  animation: revealLoaderMeta 0.85s var(--ease) 2.1s forwards;
+}
+
+.site-loader-track {
+  position: relative;
+  width: 140px;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.16);
+  overflow: hidden;
+  margin-top: -6px;
+}
+
+.site-loader-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: var(--color-white);
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation: fillLoaderLine 2.8s var(--ease) 0.1s forwards;
+}
+
+@keyframes drawLogoStroke {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes revealLogoWord {
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes revealLoaderMeta {
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes fillLoaderLine {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-loader,
+  .site-loader-svg .loader-house,
+  .site-loader-svg .loader-stem,
+  .site-loader-svg .loader-word,
+  .site-loader-sub,
+  .site-loader-bar {
+    animation: none !important;
+    transition: none !important;
+    stroke-dashoffset: 0 !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 
