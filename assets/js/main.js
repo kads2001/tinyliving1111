@@ -7,12 +7,29 @@ document.addEventListener('DOMContentLoaded', () => {
   // 1. Sticky Navbar & Scroll Progress Bar
   const siteNavbar = document.getElementById('villaNavbar');
   const heroContent = document.querySelector('.hero-nature-center');
+  const parallaxSections = document.querySelectorAll('[data-parallax-section]');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const progressBar = document.createElement('div');
   progressBar.className = 'scroll-progress-bar';
   document.body.appendChild(progressBar);
 
   let isTicking = false;
+
+  const updateParallax = () => {
+    if (prefersReducedMotion || parallaxSections.length === 0) return;
+    const vh = window.innerHeight;
+    parallaxSections.forEach(section => {
+      const img = section.querySelector('[data-parallax-img]');
+      if (!img) return;
+      const rect = section.getBoundingClientRect();
+      if (rect.bottom < 0 || rect.top > vh) return;
+      const progress = (rect.top + rect.height / 2 - vh / 2) / (vh + rect.height);
+      const maxShift = Math.min(90, rect.height * 0.14);
+      const offsetY = (progress * maxShift * 2).toFixed(2);
+      img.style.transform = `translate3d(0, ${offsetY}px, 0)`;
+    });
+  };
 
   const handleScroll = () => {
     const scrolled = window.scrollY;
@@ -29,7 +46,11 @@ document.addEventListener('DOMContentLoaded', () => {
       heroContent.style.opacity = fade.toFixed(3);
       heroContent.style.transform = `translate3d(0, ${scrolled * 0.14}px, 0)`;
     }
+
+    updateParallax();
   };
+
+  updateParallax();
 
   window.addEventListener('scroll', () => {
     if (!isTicking) {
