@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -16,6 +16,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/experiences.css">
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="icon" type="image/png" href="assets/images/logoblack.png">
     <script async src="http://localhost:3000/tracker.js" data-site-id="kads_7367acbe0281"></script>
@@ -30,13 +31,13 @@
                     <img src="assets/images/logowhite.png" alt="The Tiny Living" class="brand-logo-img">
                 </div>
                 <div class="nav-brand-text">
-                    <span class="nav-brand-title">THE TINY LIVING</span>
+                    <span class="nav-brand-title">Tiny Living Stays</span>
                     <span class="nav-brand-sub">MOUNTAIN ESTATE · KARJAT</span>
                 </div>
             </a>
 
             <ul class="nav-inline-links">
-                <li><a href="about.html" class="nav-link">The Villa</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
                 <li><a href="accommodation.html" class="nav-link">Accommodation</a></li>
                 <li><a href="experiences.html" class="nav-link active">Experiences</a></li>
                 <li><a href="gallery.html" class="nav-link">Gallery</a></li>
@@ -48,17 +49,13 @@
                     <span>+91 98200 00000</span>
                 </a>
                 <button type="button" class="nav-menu-btn" id="openMenuBtn" aria-label="Open mobile navigation menu">
-                    <div class="burger-bars" aria-hidden="true">
-                        <span></span>
-                        <span></span>
-                    </div>
-                    <span>MENU</span>
+                    <div class="burger-bars" aria-hidden="true"><span></span><span></span><span></span></div>
                 </button>
             </div>
         </div>
     </header>
 
-    <!-- 02 · INNER HERO BANNER -->
+    <!-- 02 · EDITORIAL HERO WITH CHAPTER PILLS -->
     <section class="hero-inner-banner" aria-label="Curated Mountain Experiences">
         <div class="hero-bg-container">
             <img src="assets/images/outdoor_yoga.jpg" alt="Sunrise yoga overlooking the Karjat valley" class="hero-bg-img" id="heroParallaxImg" fetchpriority="high">
@@ -66,170 +63,233 @@
         </div>
 
         <div class="hero-inner-content" data-aos="fade-up" data-aos-duration="1000">
-            <span class="hero-tag-breadcrumb">CURATED EXPERIENCES · MOUNTAIN RITUALS</span>
-            <h1 class="hero-inner-title">Mountain Rituals</h1>
+            <span class="hero-tag-breadcrumb">FIELD JOURNAL · MOUNTAIN RITUALS</span>
+            <h1 class="hero-inner-title">Unhurried Days, Curated.</h1>
             <p class="hero-inner-subtitle">From dawn infinity pool swims suspended over misty gorges to candlelit banquets prepared over slow wood coals under Sahyadri stars.</p>
+
+            <nav class="exp-hero-chapters" aria-label="Jump to experience">
+                <a href="#pool-sundowners" class="exp-chapter-pill">Pool &amp; Sundowners</a>
+                <a href="#chef-banquets" class="exp-chapter-pill">Chef &amp; Dining</a>
+                <a href="#starlight-bonfire" class="exp-chapter-pill">Starlight &amp; Fire</a>
+                <a href="#nature-trails" class="exp-chapter-pill">Trails &amp; Orchards</a>
+            </nav>
         </div>
     </section>
 
-    <!-- 03 · EXPERIENCES SHOWCASE -->
-    <section style="padding: 100px 0; background-color: var(--color-ivory);">
+    <!-- 03 · ASYMMETRIC BENTO EXPERIENCE MOSAIC -->
+    <section class="exp-mosaic-section" aria-label="Estate Experiences">
         <div class="villa-container">
-            <div class="section-header-center" style="text-align: center; max-width: 800px; margin: 0 auto 60px;">
-                <span class="section-eyebrow">ESTATE EXPERIENCES</span>
-                <h2 class="section-heading-serif">Curated Mountain Rituals</h2>
-                <p style="margin: 15px auto 0; font-size: 1rem; color: var(--text-muted);">
-                    Every stay is bespoke. Our resident team customizes your days to whatever balance of restorative quiet and celebration your group desires.
-                </p>
-            </div>
-
-            <!-- RITUAL 1 -->
-            <div class="accommodation-card" data-aos="fade-up">
-                <div class="accommodation-visual">
-                    <img src="assets/images/pool_mountain_view.jpg" alt="Infinity pool overlooking the mountain ridge" loading="lazy">
-                    <span class="accommodation-badge">SIGNATURE HORIZON EDGE</span>
+            <div class="exp-intro-row" data-aos="fade-up">
+                <div class="exp-intro-copy">
+                    <span class="section-eyebrow">ESTATE EXPERIENCES</span>
+                    <h2 class="section-heading-serif">Designed Around Your Pace</h2>
+                    <p>Every stay is bespoke. Filter by the mood of the day or let our resident team shape a gentle rhythm of quiet restoration and celebration.</p>
                 </div>
-                <div class="accommodation-content">
-                    <span class="hero-tag-breadcrumb" style="margin-bottom: 12px; font-size: 0.7rem;">RITUAL 01 · VALLEY VIEW</span>
-                    <h3 class="accommodation-title">Infinity Pool Sundowners</h3>
-                    <p class="accommodation-desc">
-                        Carved into the volcanic slope, the 40-foot private infinity swimming pool appears to pour directly into the Karjat valley. As dusk arrives, golden light reflects across the water while the resident butler serves handcrafted mocktails and freshly prepared wood-fired appetizers right to your teak lounger.
-                    </p>
-                    <div class="accommodation-specs-grid">
-                        <div class="spec-cell"><strong>Length:</strong> 40-ft Infinity Edge</div>
-                        <div class="spec-cell"><strong>Water:</strong> Filtered Mountain Spring</div>
-                        <div class="spec-cell"><strong>Deck:</strong> Sun Loungers &amp; Cabana</div>
-                        <div class="spec-cell"><strong>Atmosphere:</strong> Valley Panorama</div>
-                    </div>
-                    <div style="margin-top: 24px;">
-                        <a href="booking.html" class="btn-pill-primary">RESERVE DATES</a>
-                    </div>
+
+                <div class="exp-filter-bar" role="tablist" aria-label="Filter experiences by time of day">
+                    <button type="button" class="exp-filter-btn is-active" data-exp-filter="all" role="tab" aria-selected="true">All Rituals</button>
+                    <button type="button" class="exp-filter-btn" data-exp-filter="morning" role="tab" aria-selected="false">Morning</button>
+                    <button type="button" class="exp-filter-btn" data-exp-filter="afternoon" role="tab" aria-selected="false">Afternoon</button>
+                    <button type="button" class="exp-filter-btn" data-exp-filter="evening" role="tab" aria-selected="false">Evening</button>
                 </div>
             </div>
 
-            <!-- RITUAL 2 -->
-            <div class="accommodation-card" data-aos="fade-up" style="margin-top: 40px;">
-                <div class="accommodation-visual">
+            <div class="exp-bento-grid">
+
+                <!-- FEATURE 1: WIDE MAGAZINE SPREAD (Infinity Pool) -->
+                <article class="exp-spread exp-feature-item" id="pool-sundowners" data-exp-time="afternoon" data-aos="fade-up">
+                    <div class="exp-spread-media">
+                        <img src="assets/images/pool_mountain_view.jpg" alt="Infinity pool overlooking the mountain ridge" loading="lazy">
+                        <span class="exp-media-tag">Signature Horizon Edge</span>
+                    </div>
+                    <div class="exp-spread-body">
+                        <span class="exp-time-chip">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                            Valley View · Golden Hour
+                        </span>
+                        <h3 class="exp-spread-title">Infinity Pool Sundowners</h3>
+                        <p class="exp-spread-desc">
+                            Carved into the volcanic slope, our 40-foot private infinity pool appears to pour directly into the Karjat valley. As dusk arrives, golden light reflects across the water while handcrafted mocktails and wood-fired appetizers arrive right at your teak lounger.
+                        </p>
+                        <div class="exp-meta-list">
+                            <div class="exp-meta-item">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>
+                                <span>40-ft Infinity Edge</span>
+                            </div>
+                            <div class="exp-meta-item">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                                <span>Filtered Spring Water</span>
+                            </div>
+                            <div class="exp-meta-item">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18M5 10v10M19 10v10M2 10l10-6 10 6"/></svg>
+                                <span>Sun Loungers &amp; Cabana</span>
+                            </div>
+                            <div class="exp-meta-item">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>
+                                <span>Valley Panorama</span>
+                            </div>
+                        </div>
+                        <div>
+                            <a href="booking.html" class="btn-pill-primary">RESERVE DATES</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- FEATURE 2: TALL PORTRAIT CARD (Resident Chef Banquets) -->
+                <article class="exp-portrait-card exp-feature-item" id="chef-banquets" data-exp-time="afternoon" data-aos="fade-up" data-aos-delay="80">
                     <img src="assets/images/home_cooked_meal.jpg" alt="Gourmet farm-to-table banquet served on the outdoor deck" loading="lazy">
-                    <span class="accommodation-badge">FARM-TO-TABLE DINING</span>
-                </div>
-                <div class="accommodation-content">
-                    <span class="hero-tag-breadcrumb" style="margin-bottom: 12px; font-size: 0.7rem;">RITUAL 02 · PRIVATE CHEF</span>
-                    <h3 class="accommodation-title">Resident Chef Banquets</h3>
-                    <p class="accommodation-desc">
-                        Dining at The Tiny Living is a celebration of regional Maharashtra and contemporary gourmet comfort. Our chef consults with you prior to check-in to customize lunch, high-tea, and dinner menus. Enjoy wood-grilled tandoor kebabs, slow-simmered Konkani seafood, fresh hand-rolled rotis, and estate-grown organic herbs.
-                    </p>
-                    <div class="accommodation-specs-grid">
-                        <div class="spec-cell"><strong>Cuisine:</strong> Regional &amp; Contemporary</div>
-                        <div class="spec-cell"><strong>Custom:</strong> Veg, Vegan &amp; Non-Veg</div>
-                        <div class="spec-cell"><strong>Setting:</strong> Poolside or Dining Pavilion</div>
-                        <div class="spec-cell"><strong>Specialty:</strong> Wood-Fired Grills &amp; Curries</div>
+                    <div class="exp-portrait-scrim"></div>
+                    <span class="exp-media-tag">Farm-to-Table Dining</span>
+                    <div class="exp-portrait-content">
+                        <span class="hero-tag-breadcrumb" style="margin-bottom: 0;">Private Chef</span>
+                        <h3 class="exp-portrait-title">Resident Chef Banquets</h3>
+                        <p class="exp-portrait-desc">
+                            A celebration of regional Maharashtra and contemporary comfort. Our chef curates custom lunch, high-tea, and wood-grilled dinner menus tailored around your group's schedule and dietary preferences.
+                        </p>
+                        <div class="exp-chip-row">
+                            <span class="exp-chip">Regional &amp; Contemporary</span>
+                            <span class="exp-chip">Veg · Vegan · Non-Veg</span>
+                            <span class="exp-chip">Poolside or Pavilion</span>
+                        </div>
                     </div>
-                    <div style="margin-top: 24px;">
-                        <a href="booking.html" class="btn-pill-primary">RESERVE DATES</a>
-                    </div>
-                </div>
-            </div>
+                </article>
 
-            <!-- RITUAL 3 -->
-            <div class="accommodation-card" data-aos="fade-up" style="margin-top: 40px;">
-                <div class="accommodation-visual">
+                <!-- FEATURE 3: TALL PORTRAIT CARD (Starlight Bonfire) -->
+                <article class="exp-portrait-card exp-feature-item" id="starlight-bonfire" data-exp-time="evening" data-aos="fade-up" data-aos-delay="160">
                     <img src="assets/images/slow_campfire.jpg" alt="Evening campfire with family and friends" loading="lazy">
-                    <span class="accommodation-badge">OPEN SKY FIRE PIT</span>
-                </div>
-                <div class="accommodation-content">
-                    <span class="hero-tag-breadcrumb" style="margin-bottom: 12px; font-size: 0.7rem;">RITUAL 03 · NIGHT SKY</span>
-                    <h3 class="accommodation-title">Starlight Bonfire &amp; Acoustic Evenings</h3>
-                    <p class="accommodation-desc">
-                        With virtually zero light pollution in the rural Karjat foothills, the night sky transforms into an astronomical canvas. Gather around our sunken stone fire pit as embers crackle, warm spiced chai or mulled drinks are served, and the Milky Way arches above the silhouette of the Sahyadris.
-                    </p>
-                    <div class="accommodation-specs-grid">
-                        <div class="spec-cell"><strong>Pit:</strong> Sunken Basalt Stone Hearth</div>
-                        <div class="spec-cell"><strong>Astronomy:</strong> High-Power Telescope</div>
-                        <div class="spec-cell"><strong>Ambiance:</strong> Starlight Acoustic Music</div>
-                        <div class="spec-cell"><strong>Refreshment:</strong> Spiced Chai &amp; Bites</div>
+                    <div class="exp-portrait-scrim"></div>
+                    <span class="exp-media-tag">Open Sky Fire Pit</span>
+                    <div class="exp-portrait-content">
+                        <span class="hero-tag-breadcrumb" style="margin-bottom: 0;">Night Sky</span>
+                        <h3 class="exp-portrait-title">Starlight Bonfire &amp; Acoustic Evenings</h3>
+                        <p class="exp-portrait-desc">
+                            With near-zero light pollution in the rural Karjat foothills, the sky becomes an astronomical canvas. Gather around our sunken basalt fire pit with warm spiced chai under the Sahyadri stars.
+                        </p>
+                        <div class="exp-chip-row">
+                            <span class="exp-chip">Sunken Basalt Hearth</span>
+                            <span class="exp-chip">Telescope Viewing</span>
+                            <span class="exp-chip">Spiced Chai &amp; Bites</span>
+                        </div>
                     </div>
-                    <div style="margin-top: 24px;">
-                        <a href="booking.html" class="btn-pill-primary">RESERVE DATES</a>
-                    </div>
-                </div>
-            </div>
+                </article>
 
-            <!-- RITUAL 4 -->
-            <div class="accommodation-card" data-aos="fade-up" style="margin-top: 40px;">
-                <div class="accommodation-visual">
-                    <img src="assets/images/karjat_meadow.jpg" alt="Private meadow and nature walking path" loading="lazy">
-                    <span class="accommodation-badge">3-acre ESTATE GROUNDS</span>
-                </div>
-                <div class="accommodation-content">
-                    <span class="hero-tag-breadcrumb" style="margin-bottom: 12px; font-size: 0.7rem;">RITUAL 04 · NATURE WALKS</span>
-                    <h3 class="accommodation-title">Private Nature &amp; Stream Trails</h3>
-                    <p class="accommodation-desc">
-                        Stroll through the villa's private fruit orchards—bearing mango, chikoo, guava, and papaya—down to a natural seasonal stream running along the estate border. Ideal for morning forest bathing, birdwatching (over 40 species recorded), or simple peaceful walks away from screens.
-                    </p>
-                    <div class="accommodation-specs-grid">
-                        <div class="spec-cell"><strong>Flora:</strong> 1,200+ Indigenous Trees</div>
-                        <div class="spec-cell"><strong>Fauna:</strong> 40+ Valley Bird Species</div>
-                        <div class="spec-cell"><strong>Trails:</strong> Private Stream Gully Walk</div>
-                        <div class="spec-cell"><strong>Activity:</strong> Guided Nature Walks</div>
+                <!-- FEATURE 4: REVERSED NATURE BAND (Private Nature & Stream Trails) -->
+                <article class="exp-nature-band exp-feature-item" id="nature-trails" data-exp-time="morning" data-aos="fade-up">
+                    <div>
+                        <span class="exp-time-chip">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 6 12h4l-3 6h10l-3-6h4L12 3z"/><path d="M12 18v3"/></svg>
+                            Morning · Estate Grounds
+                        </span>
+                        <h3 class="exp-spread-title">Private Nature &amp; Stream Trails</h3>
+                        <p class="exp-spread-desc">
+                            Stroll through private fruit orchards—bearing mango, chikoo, guava, and papaya—down to a natural seasonal stream along the estate border. Ideal for morning forest bathing, birdwatching, or quiet walks away from screens.
+                        </p>
+                        <div class="exp-meta-list">
+                            <div class="exp-meta-item">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 6 12h4l-3 6h10l-3-6h4L12 3z"/><path d="M12 18v3"/></svg>
+                                <span>Orchard &amp; Grove Paths</span>
+                            </div>
+                            <div class="exp-meta-item">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>
+                                <span>Seasonal Stream Walk</span>
+                            </div>
+                            <div class="exp-meta-item">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m14.5 9.5-5 2-2 5 5-2z"/></svg>
+                                <span>Guided Nature Walks</span>
+                            </div>
+                            <div class="exp-meta-item">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                <span>Private &amp; Uninterrupted</span>
+                            </div>
+                        </div>
+                        <a href="booking.html" class="btn-pill-outline">PLAN YOUR STAY</a>
                     </div>
-                    <div style="margin-top: 24px;">
-                        <a href="booking.html" class="btn-pill-primary">RESERVE DATES</a>
+
+                    <div class="exp-nature-media">
+                        <img src="assets/images/karjat_meadow.jpg" alt="Private meadow and nature walking path" loading="lazy">
+                        <div class="exp-nature-stat-card" aria-label="Estate ecology highlights">
+                            <div class="exp-nature-stat">
+                                <strong>3 Acres</strong>
+                                <span>Private Grounds</span>
+                            </div>
+                            <div class="exp-nature-stat">
+                                <strong>1,200+</strong>
+                                <span>Native Trees</span>
+                            </div>
+                            <div class="exp-nature-stat">
+                                <strong>40+</strong>
+                                <span>Bird Species</span>
+                            </div>
+                        </div>
                     </div>
-                </div>
+                </article>
+
             </div>
         </div>
     </section>
 
-    <!-- 04 · A DAY IN MOUNTAIN SOLITUDE -->
-    <section style="background-color: var(--color-forest-dark); color: var(--color-white); padding: 100px 0;">
+    <!-- 04 · A DAY IN MOUNTAIN SOLITUDE (RHYTHM TIMELINE) -->
+    <section class="exp-timeline-section" aria-label="A Day in Unhurried Mountain Solitude">
         <div class="villa-container">
-            <div class="section-header-center" style="text-align: center; max-width: 800px; margin: 0 auto 50px;">
-                <span class="hero-tag-breadcrumb" style="background: rgba(255,255,255,0.12); color: var(--color-white);">THE RHYTHM OF TIME</span>
-                <h2 class="section-heading-serif on-dark" style="margin-top: 14px;">A Day in Unhurried Mountain Solitude</h2>
-                <p style="color: var(--text-inv-sub); margin-top: 10px; font-size: 1rem;">Experience the timeless pace of life in the Sahyadri foothills.</p>
+            <div class="exp-timeline-header" data-aos="fade-up">
+                <span class="hero-tag-breadcrumb">The Rhythm of Time</span>
+                <h2 class="section-heading-serif on-dark">A Day in Unhurried Mountain Solitude</h2>
+                <p>Experience the timeless pace of life in the Sahyadri foothills—from misty first light to starlit embers.</p>
             </div>
 
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
-                <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: var(--radius-card); padding: 32px 28px;" data-aos="fade-up" data-aos-delay="100">
-                    <span style="font-family: var(--font-main); font-weight: 800; font-size: 1.15rem; color: var(--color-forest-accent); display: block; margin-bottom: 8px;">07:00 · DAWN</span>
-                    <h4 style="font-family: var(--font-main); font-weight: 800; font-size: 1.2rem; color: var(--color-white); margin-bottom: 10px;">Dawn Awakening</h4>
-                    <p style="font-size: 0.9rem; color: var(--text-inv-sub); line-height: 1.7;">Fresh mountain ginger tea served on your private balcony as mist rolls off the Sahyadri crags. Optional guided sunrise meditation.</p>
+            <div class="exp-timeline-track">
+                <div class="exp-timeline-step" data-aos="fade-up" data-aos-delay="80">
+                    <div class="exp-timeline-dot" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 2v4M4.93 10.93l1.41 1.41M2 18h2M20 18h2M19.07 10.93l-1.41 1.41M22 22H2M16 18a4 4 0 0 0-8 0"/></svg>
+                    </div>
+                    <span class="exp-timeline-hour">07:00 · Dawn</span>
+                    <h4 class="exp-timeline-title">Dawn Awakening</h4>
+                    <p class="exp-timeline-desc">Fresh mountain ginger tea served on your private balcony as mist rolls off the Sahyadri crags. Optional sunrise meditation.</p>
                 </div>
-                <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: var(--radius-card); padding: 32px 28px;" data-aos="fade-up" data-aos-delay="200">
-                    <span style="font-family: var(--font-main); font-weight: 800; font-size: 1.15rem; color: var(--color-forest-accent); display: block; margin-bottom: 8px;">10:00 · BRUNCH</span>
-                    <h4 style="font-family: var(--font-main); font-weight: 800; font-size: 1.2rem; color: var(--color-white); margin-bottom: 10px;">Poolside Brunch</h4>
-                    <p style="font-size: 0.9rem; color: var(--text-inv-sub); line-height: 1.7;">A leisurely feast prepared to your group's timetable: farm-fresh eggs, sourdough toasts, organic seasonal fruits, and regional specialties.</p>
+
+                <div class="exp-timeline-step" data-aos="fade-up" data-aos-delay="160">
+                    <div class="exp-timeline-dot" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>
+                    </div>
+                    <span class="exp-timeline-hour">10:00 · Brunch</span>
+                    <h4 class="exp-timeline-title">Poolside Brunch</h4>
+                    <p class="exp-timeline-desc">A leisurely feast prepared to your group's timetable: farm-fresh eggs, sourdough toasts, seasonal fruits, and local specialties.</p>
                 </div>
-                <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: var(--radius-card); padding: 32px 28px;" data-aos="fade-up" data-aos-delay="300">
-                    <span style="font-family: var(--font-main); font-weight: 800; font-size: 1.15rem; color: var(--color-forest-accent); display: block; margin-bottom: 8px;">16:30 · GOLDEN HOUR</span>
-                    <h4 style="font-family: var(--font-main); font-weight: 800; font-size: 1.2rem; color: var(--color-white); margin-bottom: 10px;">Sunset Golden Hour</h4>
-                    <p style="font-size: 0.9rem; color: var(--text-inv-sub); line-height: 1.7;">Lap the 40-foot infinity pool or explore the estate's orchard stream trails. Crisp refreshments and warm artisanal bites served alfresco.</p>
+
+                <div class="exp-timeline-step" data-aos="fade-up" data-aos-delay="240">
+                    <div class="exp-timeline-dot" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2"/></svg>
+                    </div>
+                    <span class="exp-timeline-hour">16:30 · Golden Hour</span>
+                    <h4 class="exp-timeline-title">Sunset Golden Hour</h4>
+                    <p class="exp-timeline-desc">Swim the 40-foot infinity pool or wander the orchard stream trails with crisp refreshments and warm artisanal bites alfresco.</p>
                 </div>
-                <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: var(--radius-card); padding: 32px 28px;" data-aos="fade-up" data-aos-delay="400">
-                    <span style="font-family: var(--font-main); font-weight: 800; font-size: 1.15rem; color: var(--color-forest-accent); display: block; margin-bottom: 8px;">20:00 · EVENING</span>
-                    <h4 style="font-family: var(--font-main); font-weight: 800; font-size: 1.2rem; color: var(--color-white); margin-bottom: 10px;">Fire Pit Banquet</h4>
-                    <p style="font-size: 0.9rem; color: var(--text-inv-sub); line-height: 1.7;">Embers crackle in the sunken stone pit. Enjoy wood-grilled tandoor courses and slow-cooked Konkani curries under celestial constellations.</p>
+
+                <div class="exp-timeline-step" data-aos="fade-up" data-aos-delay="320">
+                    <div class="exp-timeline-dot" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                    </div>
+                    <span class="exp-timeline-hour">20:00 · Evening</span>
+                    <h4 class="exp-timeline-title">Fire Pit Banquet</h4>
+                    <p class="exp-timeline-desc">Embers crackle in the sunken stone pit. Enjoy wood-grilled tandoor courses and slow-cooked Konkani curries under constellations.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 05 · FINAL CTA -->
-    <section class="section-cta-cinematic">
-        <div class="cta-bg-container">
-            <img src="assets/images/cta_twilight_escape.jpg" alt="Twilight view of the villa and infinity pool in Karjat" class="cta-bg-img" loading="lazy">
-            <div class="cta-bg-overlay"></div>
-        </div>
-        <div class="villa-container cta-content-wrapper" data-aos="zoom-in" data-aos-duration="900">
-            <span class="hero-tag-breadcrumb" style="background: rgba(255,255,255,0.15); color: var(--color-white);">CREATE TIMELESS MEMORIES</span>
-            <h2 class="section-heading-serif on-dark" style="margin-top: 16px;">Your Private Escape Awaits.</h2>
-            <p class="cta-description-lead">
-                Leave the everyday behind and experience the peaceful beauty of Karjat.
-            </p>
-            <div class="intro-actions" style="justify-content: center;">
-                <a href="booking.html" class="btn-pill-primary on-dark">CHECK AVAILABILITY</a>
-                <a href="contact.html" class="btn-pill-outline on-dark">CONTACT CONCIERGE</a>
+    <!-- 05 · BESPOKE ITINERARY CONCIERGE STRIP -->
+    <section class="exp-concierge-strip" aria-label="Customize your stay">
+        <div class="villa-container">
+            <div class="exp-concierge-box" data-aos="fade-up">
+                <div class="exp-concierge-copy">
+                    <span class="section-eyebrow">BESPOKE ITINERARIES</span>
+                    <h3>Want a Private Menu or Guided Trail?</h3>
+                    <p>Tell our resident host about celebrations, dietary preferences, or wellness sessions and we'll prepare everything before you arrive.</p>
+                </div>
+                <div class="exp-concierge-actions">
+                    <a href="booking.html" class="btn-pill-primary">CHECK AVAILABILITY</a>
+                    <a href="contact.html" class="btn-pill-outline">SPEAK WITH HOST</a>
+                </div>
             </div>
         </div>
     </section>
@@ -238,30 +298,27 @@
     <footer class="villa-footer-main" id="contact">
         <div class="villa-container">
             <div class="footer-top-grid">
-                <!-- Col 1: Brand & Coordinates -->
+                <!-- Col 1: Brand -->
                 <div class="footer-brand-bio">
                     <a href="index.html" class="nav-brand-group" style="margin-bottom: 20px;" aria-label="The Tiny Living Home">
                         <div class="nav-brand-logo-badge" aria-hidden="true">
                             <img src="assets/images/logowhite.png" alt="The Tiny Living" class="brand-logo-img">
                         </div>
                         <div class="nav-brand-text">
-                            <span class="nav-brand-title" style="color: var(--color-white);">THE TINY LIVING</span>
+                            <span class="nav-brand-title" style="color: var(--color-white);">Tiny Living Stays</span>
                             <span class="nav-brand-sub" style="color: var(--text-inv-sub);">MOUNTAIN ESTATE · KARJAT</span>
                         </div>
                     </a>
                     <p>
                         A secluded 3-acre private mountain villa sanctuary nestled beneath the Sahyadri peaks in Karjat. 4 master bedroom suites, 40-ft infinity pool, dedicated resident chef, and absolute single-party exclusivity.
                     </p>
-                    <div class="footer-coord-badge">
-                        <span>18.9102° N, 73.3283° E · Karjat, Maharashtra</span>
-                    </div>
                 </div>
 
                 <!-- Col 2: Navigation Links -->
                 <div>
                     <h4 class="footer-col-title">ESTATE</h4>
                     <ul class="footer-links-list">
-                        <li><a href="about.html">About The Villa</a></li>
+                        <li><a href="about.html">About Us</a></li>
                         <li><a href="accommodation.html">Residences &amp; Suites</a></li>
                         <li><a href="experiences.html">Curated Experiences</a></li>
                         <li><a href="gallery.html">Visual Archive</a></li>
@@ -303,6 +360,7 @@
 
             <div class="footer-bottom-bar">
                 <span>© 2026 The Tiny Living. All rights reserved. Single party exclusive hire.</span>
+                <span>Created and developed by KADS Digital Solutions</span>
                 <span>Karjat Foothills · Western Ghats · Maharashtra, India</span>
             </div>
         </div>
@@ -325,7 +383,7 @@
 
         <ul class="fullscreen-links-list">
             <li><a href="index.html" class="fullscreen-nav-link">Home</a></li>
-            <li><a href="about.html" class="fullscreen-nav-link">About The Villa</a></li>
+            <li><a href="about.html" class="fullscreen-nav-link">About Us</a></li>
             <li><a href="accommodation.html" class="fullscreen-nav-link">Accommodation</a></li>
             <li><a href="experiences.html" class="fullscreen-nav-link active">Experiences</a></li>
             <li><a href="gallery.html" class="fullscreen-nav-link">Gallery</a></li>
@@ -339,8 +397,28 @@
         </div>
     </div>
 
-    <!-- SCRIPT -->
+    <!-- SCRIPTS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="assets/js/main.js"></script>
+    <script>
+        (function () {
+            const buttons = document.querySelectorAll('[data-exp-filter]');
+            const items = document.querySelectorAll('.exp-feature-item');
+            buttons.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-exp-filter');
+                    buttons.forEach((b) => {
+                        const active = b === btn;
+                        b.classList.toggle('is-active', active);
+                        b.setAttribute('aria-selected', active ? 'true' : 'false');
+                    });
+                    items.forEach((item) => {
+                        const match = filter === 'all' || item.getAttribute('data-exp-time') === filter;
+                        item.classList.toggle('is-dimmed', !match);
+                    });
+                });
+            });
+        })();
+    </script>
 </body>
 </html>

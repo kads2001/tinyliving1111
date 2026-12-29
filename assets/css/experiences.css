@@ -1,0 +1,635 @@
+/* ==========================================================================
+   EXPERIENCES PAGE — EDITORIAL BENTO & RHYTHM TIMELINE
+   Scoped exclusively to experiences.html (distinct from accommodation.html)
+   ========================================================================== */
+
+/* 01 · Hero chapter jump pills */
+.exp-hero-chapters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.exp-chapter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(22, 22, 21, 0.35);
+  backdrop-filter: blur(8px);
+  color: rgba(255, 255, 255, 0.92);
+  font-family: var(--font-main);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.3s var(--ease), border-color 0.3s var(--ease), transform 0.3s var(--ease);
+}
+
+.exp-chapter-pill:hover {
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--color-forest-dark);
+  border-color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+/* 02 · Intro & Filter Ribbon */
+.exp-mosaic-section {
+  background: var(--color-offwhite);
+  padding: 96px 0 110px;
+}
+
+.exp-intro-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+  padding-bottom: 42px;
+  border-bottom: 1px solid rgba(26, 40, 32, 0.12);
+  margin-bottom: 52px;
+}
+
+.exp-intro-copy {
+  max-width: 600px;
+}
+
+.exp-intro-copy p {
+  margin-top: 12px;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text-muted);
+}
+
+.exp-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exp-filter-btn {
+  appearance: none;
+  cursor: pointer;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(26, 40, 32, 0.2);
+  background: transparent;
+  color: var(--text-main);
+  font-family: var(--font-main);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: all 0.28s var(--ease);
+}
+
+.exp-filter-btn:hover {
+  border-color: var(--color-forest);
+  color: var(--color-forest);
+}
+
+.exp-filter-btn.is-active {
+  background: var(--color-forest-dark);
+  border-color: var(--color-forest-dark);
+  color: var(--color-white);
+}
+
+/* 03 · Asymmetric Bento Grid */
+.exp-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.exp-feature-item {
+  transition: opacity 0.35s var(--ease), transform 0.35s var(--ease);
+}
+
+.exp-feature-item.is-dimmed {
+  opacity: 0.26;
+  transform: scale(0.985);
+}
+
+/* Feature A: Wide Magazine Spread (full 12 cols) */
+.exp-spread {
+  grid-column: span 12;
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  background: var(--color-white);
+  border: 1px solid rgba(26, 40, 32, 0.08);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 22px 60px rgba(22, 22, 21, 0.06);
+}
+
+.exp-spread-media {
+  position: relative;
+  min-height: 460px;
+  overflow: hidden;
+}
+
+.exp-spread-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease);
+}
+
+.exp-spread:hover .exp-spread-media img {
+  transform: scale(1.04);
+}
+
+.exp-media-tag {
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  z-index: 2;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(22, 22, 21, 0.68);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--color-white);
+  font-family: var(--font-main);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.exp-spread-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 52px 46px;
+}
+
+.exp-time-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-main);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-forest);
+  margin-bottom: 14px;
+}
+
+.exp-time-chip svg {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  fill: none;
+}
+
+.exp-spread-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 2.8vw, 2.45rem);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--color-forest-dark);
+  margin-bottom: 16px;
+}
+
+.exp-spread-desc {
+  font-size: 0.96rem;
+  line-height: 1.8;
+  color: var(--text-muted);
+  margin-bottom: 26px;
+}
+
+.exp-meta-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 18px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(26, 40, 32, 0.1);
+  border-bottom: 1px solid rgba(26, 40, 32, 0.1);
+  margin-bottom: 28px;
+}
+
+.exp-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.exp-meta-item svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: var(--color-forest);
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+/* Feature B & C: Tall Portrait Overlay Cards (6 cols each) */
+.exp-portrait-card {
+  grid-column: span 6;
+  position: relative;
+  min-height: 580px;
+  padding-top: 76px;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: #141915;
+  color: var(--color-white);
+  box-shadow: 0 22px 54px rgba(22, 22, 21, 0.12);
+}
+
+.exp-portrait-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.85s var(--ease);
+}
+
+.exp-portrait-card:hover img {
+  transform: scale(1.06);
+}
+
+.exp-portrait-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(12, 16, 13, 0.92) 0%,
+    rgba(12, 16, 13, 0.56) 46%,
+    rgba(12, 16, 13, 0.12) 100%
+  );
+  z-index: 1;
+}
+
+.exp-portrait-content {
+  position: relative;
+  z-index: 2;
+  padding: 40px 38px 36px;
+}
+
+.exp-portrait-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.7rem, 2.4vw, 2.15rem);
+  font-weight: 500;
+  line-height: 1.18;
+  color: var(--color-white);
+  margin: 10px 0 12px;
+}
+
+.exp-portrait-desc {
+  font-size: 0.93rem;
+  line-height: 1.72;
+  color: rgba(255, 255, 255, 0.84);
+  margin-bottom: 22px;
+  max-width: 520px;
+}
+
+.exp-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exp-chip {
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+/* Feature D: Reversed Nature Band with Floating Stat Card (full 12 cols) */
+.exp-nature-band {
+  grid-column: span 12;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 48px;
+  align-items: center;
+  background: #f0ede5;
+  border-radius: 20px;
+  padding: 48px;
+  border: 1px solid rgba(26, 40, 32, 0.08);
+}
+
+.exp-nature-media {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.exp-nature-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease);
+}
+
+.exp-nature-band:hover .exp-nature-media img {
+  transform: scale(1.04);
+}
+
+.exp-nature-stat-card {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: rgba(22, 26, 23, 0.82);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--color-white);
+  text-align: center;
+}
+
+.exp-nature-stat strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--color-white);
+}
+
+.exp-nature-stat span {
+  display: block;
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 2px;
+}
+
+/* 04 · Interactive Day-in-Solitude Rhythm Timeline */
+.exp-timeline-section {
+  background: var(--color-forest-dark);
+  color: var(--color-white);
+  padding: 106px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.exp-timeline-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 64px;
+}
+
+.exp-timeline-header p {
+  color: var(--text-inv-sub);
+  margin-top: 12px;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.exp-timeline-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.exp-timeline-track::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  left: 8%;
+  right: 8%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(196, 214, 198, 0.55),
+    rgba(255, 255, 255, 0.08)
+  );
+  z-index: 0;
+}
+
+.exp-timeline-step {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 0 12px;
+}
+
+.exp-timeline-dot {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+  background: var(--color-forest-dark);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c9dbc9;
+  transition: background 0.3s var(--ease), color 0.3s var(--ease), transform 0.3s var(--ease);
+}
+
+.exp-timeline-step:hover .exp-timeline-dot {
+  background: #c9dbc9;
+  color: var(--color-forest-dark);
+  transform: scale(1.08);
+}
+
+.exp-timeline-dot svg {
+  width: 22px;
+  height: 22px;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+.exp-timeline-hour {
+  display: block;
+  font-family: var(--font-main);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #a9c2ad;
+  margin-bottom: 10px;
+}
+
+.exp-timeline-title {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--color-white);
+  margin-bottom: 10px;
+}
+
+.exp-timeline-desc {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+/* 05 · Bespoke Itinerary Strip */
+.exp-concierge-strip {
+  background: var(--color-offwhite);
+  padding: 72px 0;
+  border-top: 1px solid rgba(26, 40, 32, 0.08);
+}
+
+.exp-concierge-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.exp-concierge-copy {
+  max-width: 580px;
+}
+
+.exp-concierge-copy h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 2.5vw, 2.15rem);
+  font-weight: 500;
+  color: var(--color-forest-dark);
+  margin-top: 8px;
+}
+
+.exp-concierge-copy p {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.exp-concierge-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .exp-spread {
+    grid-template-columns: 1fr;
+  }
+  .exp-spread-media {
+    min-height: 360px;
+  }
+  .exp-spread-body {
+    padding: 38px 32px;
+  }
+  .exp-nature-band {
+    grid-template-columns: 1fr;
+    padding: 34px;
+    gap: 32px;
+  }
+  .exp-timeline-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 28px;
+  }
+  .exp-timeline-track::before {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .exp-mosaic-section {
+    padding: 68px 0 76px;
+  }
+  .exp-filter-bar {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .exp-filter-btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 9px 14px;
+    font-size: 0.68rem;
+  }
+  .exp-portrait-card {
+    grid-column: span 12;
+    min-height: 460px;
+    padding-top: 78px;
+  }
+  .exp-portrait-content {
+    padding: 28px 24px;
+  }
+  .exp-meta-list {
+    grid-template-columns: 1fr;
+  }
+  .exp-nature-band {
+    padding: 24px;
+  }
+  .exp-nature-stat-card {
+    position: static;
+    margin-top: 14px;
+    background: var(--color-forest-dark);
+  }
+  .exp-timeline-track {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .exp-hero-chapters {
+    gap: 8px;
+  }
+  .exp-chapter-pill {
+    padding: 8px 14px;
+    font-size: 0.66rem;
+    letter-spacing: 0.1em;
+  }
+  .exp-spread-body {
+    padding: 28px 20px;
+  }
+  .exp-spread-media {
+    min-height: 260px;
+  }
+  .exp-portrait-card {
+    min-height: 420px;
+    padding-top: 76px;
+  }
+  .exp-nature-stat-card {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    text-align: center;
+  }
+  .exp-concierge-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .exp-concierge-actions .btn-pill-primary,
+  .exp-concierge-actions .btn-pill-outline {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+}

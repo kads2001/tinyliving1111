@@ -294,10 +294,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const captionEl = archShowcase.querySelector('[data-arch-caption]');
 
     const meta = [
-      { tag: '01 · ARCHITECTURE', caption: 'Hand-plastered walls, clay-tiled eaves & sweeping Sahyadri ridge views.' },
-      { tag: '02 · INTERIORS', caption: 'Cool lime-plastered walls, reclaimed teak bed & calm morning valley light.' },
-      { tag: '03 · LIVING PAVILION', caption: 'Arched glass doors opening straight onto sunlit banana groves and courtyards.' },
-      { tag: '04 · DINING', caption: 'Fresh home-cooked Maharashtrian meals served around your schedule.' },
+      { tag: 'ARCHITECTURE', caption: 'Hand-plastered walls, clay-tiled eaves & sweeping Sahyadri ridge views.' },
+      { tag: 'INTERIORS', caption: 'Cool lime-plastered walls, reclaimed teak bed & calm morning valley light.' },
+      { tag: 'LIVING PAVILION', caption: 'Arched glass doors opening straight onto sunlit banana groves and courtyards.' },
+      { tag: 'DINING', caption: 'Fresh home-cooked Maharashtrian meals served around your schedule.' },
     ];
 
     const activateSlide = (index) => {
