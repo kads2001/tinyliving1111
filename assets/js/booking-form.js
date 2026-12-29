@@ -1,5 +1,5 @@
 /**
- * THE GLASS HOUSE ESTATE · BOOKING ENQUIRY & WHATSAPP ENGINE
+ * TINY LIVING STAYS · BOOKING ENQUIRY & WHATSAPP ENGINE
  * Concurrency validation, Ref ID generation, atomic booking submission
  */
 
@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const name = scope.querySelector('#guestFullName, input[name="guestName"]')?.value.trim() || 'Guest';
 
       const msg = encodeURIComponent(
-        `Hello The Tiny Living! I am planning a private getaway to your Karjat estate.\n\n` +
+        `Hello Tiny Living Stays! I am planning a private getaway to your Karjat estate.\n\n` +
         `Guest Name: ${name}\n` +
         `Dates: ${checkIn} to ${checkOut}\n` +
         `Total Guests: ${guests}\n\n` +

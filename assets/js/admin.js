@@ -1,5 +1,5 @@
 /**
- * THE GLASS HOUSE ESTATE · VILLA OWNER ADMIN DASHBOARD SCRIPT
+ * TINY LIVING STAYS · VILLA OWNER ADMIN DASHBOARD SCRIPT
  * Authentication, Booking Approvals/Rejections, Date Blocking, Rate Management
  */
 

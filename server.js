@@ -284,7 +284,7 @@ const server = http.createServer(async (req, res) => {
 
       // Build WhatsApp prefilled message URL
       const waMsg = encodeURIComponent(
-        `Hello Glass House Estate! I have submitted a booking request for your Karjat villa.\n\n` +
+        `Hello Tiny Living Stays! I have submitted a booking request for your Karjat retreat.\n\n` +
         `Ref ID: ${refId}\n` +
         `Guest: ${guestName}\n` +
         `Dates: ${checkIn} to ${checkOut} (${quote.nights} Nights)\n` +
@@ -433,7 +433,7 @@ const server = http.createServer(async (req, res) => {
     if (err || !stats.isFile()) {
       // 404 handler
       res.writeHead(404, { 'Content-Type': 'text/html; charset=UTF-8' });
-      res.end(`<!DOCTYPE html><html><head><title>Page Not Found · The Glass House Estate</title></head><body style="background:#252824;color:#F5F2EA;font-family:sans-serif;text-align:center;padding:100px;"><h1>404 · Page Not Found</h1><p>The sanctuary page you requested does not exist.</p><a href="/" style="color:#D8CDBB;">Return to Home</a></body></html>`);
+      res.end(`<!DOCTYPE html><html><head><title>Page Not Found · Tiny Living Stays</title></head><body style="background:#252824;color:#F5F2EA;font-family:sans-serif;text-align:center;padding:100px;"><h1>404 · Page Not Found</h1><p>The sanctuary page you requested does not exist.</p><a href="/" style="color:#D8CDBB;">Return to Home</a></body></html>`);
       return;
     }
 
@@ -463,5 +463,5 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`[THE GLASS HOUSE ESTATE] Full-Stack Server running at http://localhost:${PORT}/`);
+  console.log(`[TINY LIVING STAYS] Full-Stack Server running at http://localhost:${PORT}/`);
 });

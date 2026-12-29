@@ -1,6 +1,6 @@
 {
   "villa": {
-    "name": "The Glass House Estate",
+    "name": "Tiny Living Stays",
     "tagline": "Private Luxury Mountain Villa · Karjat",
     "location": "Karjat, Maharashtra, India",
     "coordinates": "18.9102° N, 73.3283° E",
@@ -11,12 +11,12 @@
     "nearestAirport": "Navi Mumbai Int'l Airport (58 km) / Mumbai CSMIA (84 km)",
     "phone": "+91 98200 12345",
     "whatsapp": "919820012345",
-    "email": "stay@theglasshousekarjat.com",
+    "email": "stay@tinylivingstays.com",
     "specs": {
       "bedrooms": 4,
       "bathrooms": 5,
       "maxGuests": 12,
-      "area": "12 Private Acres",
+      "area": "3 Private Acres",
       "pool": "40-ft Private Infinity Pool",
       "views": "360° Sahyadri Mountain Escarpment"
     },
@@ -136,7 +136,7 @@
       "icon": "car"
     },
     {
-      "name": "12 Acres Private Nature Trails",
+      "name": "3 Acres Private Nature Trails",
       "desc": "Private seasonal waterfall trail, freshwater stream dip, and birdwatching meadow.",
       "icon": "tree"
     }
@@ -259,14 +259,14 @@
       "city": "South Mumbai",
       "rating": 5,
       "date": "October 2026",
-      "review": "The Glass House is by far the most exquisite private villa in Karjat. The infinity pool looking straight into the misty escarpments, combined with the resident chef's Maharashtrian thali, made our 15th anniversary unforgettable. Utter privacy and absolute luxury."
+      "review": "Tiny Living Stays is by far the most exquisite private retreat in Karjat. The infinity pool looking straight into the misty escarpments, combined with the resident chef's Maharashtrian thali, made our 15th anniversary unforgettable. Utter privacy and absolute luxury."
     },
     {
       "name": "Dr. Sameer Kulkarni & Family",
       "city": "Kothrud, Pune",
       "rating": 5,
       "date": "September 2026",
-      "review": "Just a 3-hour smooth drive from Pune. Having the entire 12-acre property to ourselves meant our children could explore the stream and lawn freely while we enjoyed coffee on the verandah. The bedrooms feel like a five-star international retreat."
+      "review": "Just a 3-hour smooth drive from Pune. Having the entire 3-acre property to ourselves meant our children could explore the stream and lawn freely while we enjoyed coffee on the verandah. The bedrooms feel like a five-star international retreat."
     },
     {
       "name": "Pooja Mehta & Friends",
@@ -300,7 +300,7 @@
     {
       "category": "Pets Policy",
       "q": "Is the villa pet-friendly?",
-      "a": "Yes, we warmly welcome well-mannered pets! Our 12-acre enclosed estate offers ample open lawns for pets to run freely. Please inform us during booking so our caretakers can prepare."
+      "a": "Yes, we warmly welcome well-mannered pets! Our 3-acre enclosed estate offers ample open lawns for pets to run freely. Please inform us during booking so our caretakers can prepare."
     },
     {
       "category": "Connectivity",

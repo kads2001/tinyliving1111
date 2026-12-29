@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin
 Disallow: /api/
 
-Sitemap: https://theglasshousekarjat.com/sitemap.xml
+Sitemap: https://tinylivingstays.com/sitemap.xml

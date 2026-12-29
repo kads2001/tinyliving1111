@@ -1,5 +1,5 @@
 /**
- * THE GLASS HOUSE ESTATE · GALLERY & FULLSCREEN LIGHTBOX
+ * TINY LIVING STAYS · GALLERY & FULLSCREEN LIGHTBOX
  * Category filtering, keyboard navigation, previous/next controls
  */
 
@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const item = visibleItems[activeIndex];
     const img = item.querySelector('img');
-    const caption = item.getAttribute('data-caption') || item.getAttribute('data-title') || img?.getAttribute('alt') || 'The Glass House Estate';
+    const caption = item.getAttribute('data-caption') || item.getAttribute('data-title') || img?.getAttribute('alt') || 'Tiny Living Stays';
 
     if (lightboxImg && img) lightboxImg.src = item.getAttribute('data-src') || img.src;
     if (lightboxCaption) lightboxCaption.textContent = caption;

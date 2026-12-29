@@ -1,5 +1,5 @@
 /**
- * THE GLASS HOUSE ESTATE · MAIN SITE INTERACTIONS
+ * TINY LIVING STAYS · MAIN SITE INTERACTIONS
  * Sticky Navbar Transition, Fullscreen Mobile Menu, FAQ Accordion, Parallax
  */
 

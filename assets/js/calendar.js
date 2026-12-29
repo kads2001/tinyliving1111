@@ -1,5 +1,5 @@
 /**
- * THE GLASS HOUSE ESTATE · INTERACTIVE AVAILABILITY CALENDAR
+ * TINY LIVING STAYS · INTERACTIVE AVAILABILITY CALENDAR
  * Functional Date-Range Selection, Past-Date Disabling, Concurrency & Overlap Checking
  */
 

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   THE GLASS HOUSE ESTATE · PRIVATE MOUNTAIN VILLA (KARJAT)
+   TINY LIVING STAYS · PRIVATE MOUNTAIN VILLA (KARJAT)
    Design Direction : Inspired by Modern Nature Luxury (Forest Green & White)
    Banner Structure : Iconic "Nature" Display + Floating Detail Cards + 4-Col Dock
    Container        : 1600px Unified Max-Width
@@ -432,7 +432,8 @@ ul {
   font-family: var(--font-main);
   font-size: 1.2rem;
   font-weight: 800;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
   color: var(--color-white);
   line-height: 1;
   white-space: nowrap;
