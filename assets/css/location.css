@@ -6,6 +6,7 @@
 .loc-facts-strip {
   background-color: var(--color-white);
   border-bottom: 1px solid var(--border-subtle);
+  padding: 10px 0;
 }
 
 .loc-facts-grid {
@@ -485,7 +486,7 @@
 
   .loc-tab-btn {
     padding: 12px 10px;
-    font-size: 0.68rem;
+    font-size: 0.72rem;
     letter-spacing: 0.08em;
     text-align: center;
   }

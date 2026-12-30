@@ -37,7 +37,7 @@
   --text-main: #181817;
   --text-forest: #181817;
   --text-muted: #585651;
-  --text-light: #827F78;
+  --text-light: #5C5953;
   --text-white: #FFFFFF;
   --text-inv-sub: #D4D1CA;
 
@@ -440,9 +440,9 @@ ul {
 }
 
 .nav-brand-sub {
-  font-size: 0.58rem;
+  font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--color-gold-light);
   margin-top: 3px;
@@ -673,7 +673,7 @@ ul {
 .estate-fact-strip {
   background-color: var(--color-offwhite);
   border-bottom: 1px solid var(--border-light);
-  padding: 0;
+  padding: 10px 0;
 }
 
 .estate-fact-grid {
@@ -1310,7 +1310,7 @@ ul {
   line-height: 1.55;
   color: var(--text-muted);
   margin-top: 6px;
-  opacity: 0.62;
+  opacity: 0.92;
   transition: opacity var(--transition-fast), color var(--transition-fast);
 }
 
@@ -1416,7 +1416,7 @@ ul {
 .arch-stage-tag {
   display: block;
   font-family: var(--font-main);
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -1871,7 +1871,7 @@ ul {
   border: 1px solid var(--border-white);
   border-radius: var(--radius-pill);
   font-family: var(--font-main);
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -2103,7 +2103,7 @@ ul {
   border: 1px solid rgba(255, 255, 255, 0.24);
   backdrop-filter: blur(8px);
   font-family: var(--font-main);
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -2125,7 +2125,7 @@ ul {
 .ritual-category {
   display: block;
   font-family: var(--font-main);
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -3411,7 +3411,7 @@ ul {
 }
 
 .footer-brand-tagline {
-  font-size: 0.65rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -3512,7 +3512,7 @@ ul {
 .floating-whatsapp-trigger {
   width: 48px;
   height: 48px;
-  background-color: #25D366;
+  background-color: #0F7A3B;
   color: #FFFFFF;
   border: none;
   border-radius: 50%;
@@ -4116,7 +4116,7 @@ body > .floating-whatsapp-trigger {
   }
   .overlay-close-btn {
     padding: 8px 14px;
-    font-size: 0.68rem;
+    font-size: 0.72rem;
     letter-spacing: 0.14em;
   }
   .fullscreen-links-list {
@@ -4129,7 +4129,7 @@ body > .floating-whatsapp-trigger {
     line-height: 1.2;
   }
   .fullscreen-nav-overlay > div:last-child {
-    font-size: 0.66rem !important;
+    font-size: 0.72rem !important;
     letter-spacing: 0.1em !important;
     line-height: 1.65;
     padding-top: 12px;
@@ -4137,7 +4137,7 @@ body > .floating-whatsapp-trigger {
     flex-shrink: 0;
   }
   .footer-bottom-bar {
-    font-size: 0.68rem;
+    font-size: 0.72rem;
     letter-spacing: 0.05em;
     padding-top: 24px;
   }
@@ -4159,7 +4159,7 @@ body > .floating-whatsapp-trigger {
   }
   .nav-menu-btn {
     padding: 7px 10px;
-    font-size: 0.68rem;
+    font-size: 0.72rem;
   }
 }
 

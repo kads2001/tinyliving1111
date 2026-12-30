@@ -293,10 +293,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const captionEl = archShowcase.querySelector('[data-arch-caption]');
 
     const meta = [
-      { tag: 'ARCHITECTURE', caption: 'Natural basalt stone, clay roof tiles & a home designed to merge with its surroundings.' },
-      { tag: 'INTERIORS', caption: 'Big spacious rooms with cool cowdung flooring drenched in earthy tones.' },
-      { tag: 'INDOOR–OUTDOOR', caption: 'Open indoor–outdoor living spaces designed to become part of the landscape.' },
-      { tag: 'DINING', caption: 'Homely local and seasonal meals served around your schedule.' },
+      { tag: 'EXTERIOR', caption: 'Basalt stone walls, clay roof tiles, and arched wooden doors facing the hills.' },
+      { tag: 'BEDROOMS', caption: 'Two calm earth-toned bedrooms with cool cowdung flooring and daylight windows.' },
+      { tag: 'VERANDAH', caption: 'A bamboo-roofed sunken lounge that opens straight onto the garden.' },
+      { tag: 'OUTDOOR BATH', caption: 'A carved stone soaking tub tucked between palms and terracotta walls.' },
     ];
 
     const activateSlide = (index) => {
