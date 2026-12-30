@@ -678,7 +678,7 @@ ul {
 
 .estate-fact-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 0;
   border-left: 1px solid var(--border-subtle);
   border-right: 1px solid var(--border-subtle);
@@ -687,8 +687,8 @@ ul {
 .estate-fact-item {
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 26px 22px;
+  gap: 12px;
+  padding: 24px 16px;
   border-right: 1px solid var(--border-subtle);
   background-color: transparent;
   transition: background-color var(--transition-fast);
@@ -774,11 +774,8 @@ ul {
   .estate-fact-item:nth-child(2n) {
     border-right: none;
   }
-  .estate-fact-item:last-child {
-    grid-column: span 2;
-    border-right: none;
+  .estate-fact-item:nth-last-child(-n+2) {
     border-bottom: none;
-    justify-content: center;
   }
   .estate-fact-icon {
     width: 34px;
@@ -4361,35 +4358,32 @@ body > .floating-whatsapp-trigger {
   pointer-events: none;
 }
 
-.site-loader-svg {
-  width: 96px;
-  height: auto;
+.site-loader-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  animation: revealLoaderMeta 0.9s var(--ease) 0.1s forwards;
+}
+
+.site-loader-logo-wrap {
+  height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   overflow: visible;
 }
 
-.site-loader-svg .loader-house {
-  stroke-dasharray: 100;
-  stroke-dashoffset: 100;
-  animation: drawLogoStroke 1.85s var(--ease) 0.1s forwards;
-}
-
-.site-loader-svg .loader-stem {
-  stroke-dasharray: 100;
-  stroke-dashoffset: 100;
-  animation: drawLogoStroke 1.05s var(--ease) 0.9s forwards;
-}
-
-.site-loader-svg .loader-word {
-  opacity: 0;
-  transform: translate3d(-6px, 0, 0);
-}
-
-.site-loader-svg .loader-word-1 {
-  animation: revealLogoWord 0.85s var(--ease) 1.55s forwards;
-}
-
-.site-loader-svg .loader-word-2 {
-  animation: revealLogoWord 0.85s var(--ease) 1.9s forwards;
+.site-loader-logo {
+  width: auto;
+  height: 92px;
+  object-fit: contain;
+  display: block;
+  transform: scale(1.18);
+  transform-origin: center;
+  filter: brightness(1.25) contrast(1.15) drop-shadow(0 0 0.45px rgba(255, 255, 255, 0.9));
 }
 
 .site-loader-sub {
@@ -4401,7 +4395,7 @@ body > .floating-whatsapp-trigger {
   color: rgba(255, 255, 255, 0.58);
   opacity: 0;
   transform: translate3d(0, 8px, 0);
-  animation: revealLoaderMeta 0.85s var(--ease) 2.1s forwards;
+  animation: revealLoaderMeta 0.85s var(--ease) 0.45s forwards;
 }
 
 .site-loader-track {
@@ -4425,19 +4419,6 @@ body > .floating-whatsapp-trigger {
   animation: fillLoaderLine 2.8s var(--ease) 0.1s forwards;
 }
 
-@keyframes drawLogoStroke {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
-@keyframes revealLogoWord {
-  to {
-    opacity: 1;
-    transform: translate3d(0, 0, 0);
-  }
-}
-
 @keyframes revealLoaderMeta {
   to {
     opacity: 1;
@@ -4451,16 +4432,20 @@ body > .floating-whatsapp-trigger {
   }
 }
 
+@media (max-width: 480px) {
+  .site-loader-logo-wrap,
+  .site-loader-logo {
+    height: 76px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .site-loader,
-  .site-loader-svg .loader-house,
-  .site-loader-svg .loader-stem,
-  .site-loader-svg .loader-word,
+  .site-loader-brand,
   .site-loader-sub,
   .site-loader-bar {
     animation: none !important;
     transition: none !important;
-    stroke-dashoffset: 0 !important;
     opacity: 1 !important;
     transform: none !important;
   }

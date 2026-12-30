@@ -9,13 +9,12 @@ document.addEventListener('DOMContentLoaded', () => {
   loader.className = 'site-loader';
   loader.setAttribute('aria-hidden', 'true');
   loader.innerHTML = `
-    <svg class="site-loader-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 148" fill="none">
-      <path class="loader-house" pathLength="100" d="M58 130 H12 V48 L55 10 L98 48 V110" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
-      <path class="loader-stem" pathLength="100" d="M55 10 V88" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="square"/>
-      <text class="loader-word loader-word-1" x="64" y="88" fill="#FFFFFF" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.5">iny</text>
-      <text class="loader-word loader-word-2" x="64" y="131" fill="#FFFFFF" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0.5">iving</text>
-    </svg>
-    <span class="site-loader-sub">Karjat · Western Ghats</span>
+    <div class="site-loader-brand">
+      <div class="site-loader-logo-wrap">
+        <img src="assets/images/logowhite.png" alt="Tiny Living Stays" class="site-loader-logo">
+      </div>
+    </div>
+    <span class="site-loader-sub">Karjat, Maharashtra</span>
     <div class="site-loader-track"><span class="site-loader-bar"></span></div>
   `;
   document.body.prepend(loader);
@@ -294,10 +293,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const captionEl = archShowcase.querySelector('[data-arch-caption]');
 
     const meta = [
-      { tag: 'ARCHITECTURE', caption: 'Hand-plastered walls, clay-tiled eaves & sweeping Sahyadri ridge views.' },
-      { tag: 'INTERIORS', caption: 'Cool lime-plastered walls, reclaimed teak bed & calm morning valley light.' },
-      { tag: 'LIVING PAVILION', caption: 'Arched glass doors opening straight onto sunlit banana groves and courtyards.' },
-      { tag: 'DINING', caption: 'Fresh home-cooked Maharashtrian meals served around your schedule.' },
+      { tag: 'ARCHITECTURE', caption: 'Natural basalt stone, clay roof tiles & a home designed to merge with its surroundings.' },
+      { tag: 'INTERIORS', caption: 'Big spacious rooms with cool cowdung flooring drenched in earthy tones.' },
+      { tag: 'INDOOR–OUTDOOR', caption: 'Open indoor–outdoor living spaces designed to become part of the landscape.' },
+      { tag: 'DINING', caption: 'Homely local and seasonal meals served around your schedule.' },
     ];
 
     const activateSlide = (index) => {
